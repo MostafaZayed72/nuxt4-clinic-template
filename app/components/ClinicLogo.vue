@@ -60,6 +60,12 @@ defineProps<{
         <circle cx="12" cy="8" r="4" />
         <path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2" />
       </svg>
+      <!-- Gynecology & Obstetrics (Dr. Shoala Clinic) -->
+      <svg v-else-if="specialty === 'gynecology'" class="w-7 h-7" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 23.5s-7.5-4.7-7.5-10.5A4.8 4.8 0 0 1 11.3 8c1.4 0 2.7.7 2.7 1.8C14 8.7 15.3 8 16.7 8a4.8 4.8 0 0 1 4.8 5c0 5.8-7.5 10.5-7.5 10.5Z" />
+        <circle cx="14" cy="13.5" r="2.2" stroke="#FDE68A" stroke-width="1.6" />
+        <path d="M14 4.5v2M11 5.5l1 1.5M17 5.5l-1 1.5" stroke="#FDE68A" stroke-width="1.5" />
+      </svg>
       <!-- General / Default Medical Cross -->
       <svg v-else class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3Z" />

@@ -363,6 +363,355 @@ const alexCarePediatricsConfig: ClinicConfig = {
   availableSlots: ['03:00 PM', '04:00 PM', '05:00 PM', '06:30 PM', '07:30 PM', '08:30 PM'],
 }
 
+const drShoalaConfig: ClinicConfig = {
+  specialty: 'gynecology',
+  clinicName: {
+    ar: 'عيادة د. شعلة للنساء والتوليد',
+    en: 'Dr. Shoala OB/GYN Clinic',
+  },
+  tagline: {
+    ar: 'رعاية طبية متكاملة في أمراض النساء والتوليد وعلاج تأخر الإنجاب للزوجين بالأزاريطة، الإسكندرية',
+    en: 'Comprehensive Obstetrics, Gynecology & Fertility Care in El-Azarita, Alexandria',
+  },
+  logoUrl: '',
+  doctor: {
+    name: {
+      ar: 'د. محمد سعيد شعلة',
+      en: 'Dr. Mohamed Said Shoala',
+    },
+    title: {
+      ar: 'إخصائي أمراض النساء والتوليد وعلاج العقم للزوجين',
+      en: 'Specialist of Obstetrics, Gynecology & Couples Infertility',
+    },
+    specialtyLabel: {
+      ar: 'أمراض النساء والتوليد وعلاج العقم',
+      en: 'Obstetrics, Gynecology & Fertility',
+    },
+    bio: {
+      ar: 'خبرة متميزة في متابعة الحمل الطبيعي وعالي الخطورة بأحدث أجهزة السونار رباعي الأبعاد، والولادة الآمنة بدون ألم، وتشخيص وعلاج تأخر الإنجاب للزوجين ومناظير النساء بأعلى معايير الأمان والرعاية في قلب الأزاريطة بالإسكندرية.',
+      en: 'Dedicated specialist in high-risk and routine prenatal care with 4D ultrasound, safe painless delivery, couples fertility management, and gynecologic endoscopy in El-Azarita, Alexandria.',
+    },
+    photoUrl: '/images/doctor-male.jpg',
+    experienceYears: 13,
+    patientsCount: '+10,500',
+    proceduresCount: '+4,200',
+    rating: '4.9',
+    credentials: [
+      {
+        ar: 'إخصائي أمراض النساء والتوليد — الإسكندرية',
+        en: 'Specialist of Obstetrics & Gynecology — Alexandria',
+      },
+      {
+        ar: 'متابعة الحمل والسونار رباعي الأبعاد (4D Ultrasound)',
+        en: 'High-Risk Pregnancy & 4D Fetal Ultrasound Diagnostics',
+      },
+      {
+        ar: 'تشخيص وعلاج تأخر الإنجاب للزوجين ومناظير النساء',
+        en: 'Couples Fertility Care & Diagnostic / Operative Endoscopy',
+      },
+    ],
+  },
+  contact: {
+    phone: '+20 100 610 0045',
+    whatsapp: '201006100045',
+    email: 'shaalamohammed@gmail.com',
+    city: {
+      ar: 'الأزاريطة، الإسكندرية',
+      en: 'El-Azarita, Alexandria',
+    },
+  },
+  heroSlides: [
+    {
+      image: '/images/cardio-hero-2.jpg',
+      eyebrow: {
+        ar: 'الأزاريطة • ٢٣ شارع شامبليون',
+        en: 'El-Azarita • 23 Champollion St.',
+      },
+      headline: {
+        ar: 'رعاية مطمئنة للأم والجنين من بداية الحمل وحتى الولادة الآمنة',
+        en: 'Reassuring Maternal & Fetal Care from Early Pregnancy to Safe Delivery',
+      },
+      subheadline: {
+        ar: 'متابعة دقيقة بأحدث أجهزة السونار رباعي الأبعاد 4D وخطط ولادة آمنة بدون ألم تحت إشراف د. محمد سعيد شعلة.',
+        en: 'Precision 4D ultrasound monitoring and safe, pain-managed delivery plans led by Dr. Mohamed Said Shoala.',
+      },
+      primaryCta: { ar: 'احجز موعدك الآن', en: 'Book Appointment' },
+      secondaryCta: { ar: 'خدمات العيادة', en: 'Our Services' },
+    },
+    {
+      image: '/images/cardio-hero-1.jpg',
+      eyebrow: {
+        ar: 'علاج تأخر الإنجاب للزوجين',
+        en: 'Couples Fertility & Reproductive Care',
+      },
+      headline: {
+        ar: 'تشخيص علمي دقيق وحلول متكاملة لعلاج تأخر الإنجاب',
+        en: 'Evidence-Based Diagnostics & Tailored Fertility Solutions',
+      },
+      subheadline: {
+        ar: 'نضع خطة علاجية واضحة ومخصصة لكل زوجين مع متابعة مستمرة وخصوصية تامة في قلب الإسكندرية.',
+        en: 'Personalized treatment protocols for couples with attentive follow-up and complete privacy in Alexandria.',
+      },
+      primaryCta: { ar: 'احجز استشارة الآن', en: 'Book Consultation' },
+      secondaryCta: { ar: 'مقالات التوعية', en: 'Medical Articles' },
+    },
+  ],
+  services: [
+    {
+      id: 'ob-4d',
+      icon: 'HeartPulse',
+      image: '/images/cardio-hero-2.jpg',
+      title: {
+        ar: 'متابعة الحمل والسونار رباعي الأبعاد (4D)',
+        en: 'Pregnancy Follow-Up & 4D Ultrasound',
+      },
+      description: {
+        ar: 'متابعة نمو الجنين وفحص التشوهات المبكر بالسونار رباعي الأبعاد والاطمئنان على صحة الأم.',
+        en: 'Detailed fetal growth tracking and anomaly screening with modern 4D ultrasound.',
+      },
+      duration: { ar: '٣٠ دقيقة', en: '30 mins' },
+    },
+    {
+      id: 'delivery',
+      icon: 'ShieldCheck',
+      image: '/images/cardio-hero-1.jpg',
+      title: {
+        ar: 'الولادة الطبيعية بدون ألم والقيصرية الآمنة',
+        en: 'Painless Natural & Safe Cesarean Delivery',
+      },
+      description: {
+        ar: 'تخطيط متكامل ليوم الولادة بأعلى معايير الأمان الطبي والتعقيم ورعاية ما بعد الولادة.',
+        en: 'Comprehensive delivery planning with modern pain relief and attentive postpartum care.',
+      },
+      duration: { ar: '٤٥ دقيقة', en: '45 mins' },
+    },
+    {
+      id: 'fertility',
+      icon: 'Sparkles',
+      image: '/images/cardio-article-2.jpg',
+      title: {
+        ar: 'علاج تأخر الإنجاب والعقم للزوجين',
+        en: 'Couples Infertility & Fertility Care',
+      },
+      description: {
+        ar: 'تقييم الهرمونات والتبويض ووضع بروتوكولات علاجية دقيقة ومخصصة لزيادة فرص الحمل.',
+        en: 'Hormonal profiling, ovulation tracking, and tailored fertility treatment protocols.',
+      },
+      duration: { ar: '٣٥ دقيقة', en: '35 mins' },
+    },
+    {
+      id: 'endoscopy',
+      icon: 'Activity',
+      image: '/images/cardio-article-1.jpg',
+      title: {
+        ar: 'مناظير الرحم والبطن التشخيصية والعلاجية',
+        en: 'Hysteroscopy & Laparoscopic Gynecology',
+      },
+      description: {
+        ar: 'تدخلات دقيقة بأقل قدر من الألم وفترة تعافٍ سريعة لعلاج الأورام الليفية والالتصاقات.',
+        en: 'Minimally invasive endoscopic procedures for fibroids, polyps, and rapid recovery.',
+      },
+      duration: { ar: '٤٠ دقيقة', en: '40 mins' },
+    },
+    {
+      id: 'pcos',
+      icon: 'ClipboardCheck',
+      image: '/images/hero-3.jpg',
+      title: {
+        ar: 'علاج تكيس المبايض واضطرابات الدورة',
+        en: 'PCOS & Hormonal Balance Care',
+      },
+      description: {
+        ar: 'برامج علاجية وغذائية متوازنة لضبط الهرمونات وتنظيم التبويض وتحسين الخصوبة.',
+        en: 'Balanced medical and lifestyle plans to regulate cycles and support reproductive health.',
+      },
+      duration: { ar: '٢٥ دقيقة', en: '25 mins' },
+    },
+    {
+      id: 'checkup',
+      icon: 'Stethoscope',
+      image: '/images/hero-1.jpg',
+      title: {
+        ar: 'الفحص النسائي الدوري وتنظيم الأسرة',
+        en: 'Routine Gynecology & Family Planning',
+      },
+      description: {
+        ar: 'كشف دوري شامل للاطمئنان المبكر واختيار الوسيلة الأنسب لتنظيم الأسرة بأمان.',
+        en: 'Preventive women’s health screenings and safe, individualized family planning.',
+      },
+      duration: { ar: '٢٥ دقيقة', en: '25 mins' },
+    },
+  ],
+  articles: [
+    {
+      id: 'ob-art-1',
+      category: { ar: 'متابعة الحمل', en: 'Prenatal Care' },
+      title: {
+        ar: 'أهمية السونار رباعي الأبعاد (4D) في متابعة نمو الجنين',
+        en: 'Why 4D Ultrasound Matters for Monitoring Fetal Development',
+      },
+      excerpt: {
+        ar: 'متى يُنصح بإجراء السونار التفصيلي وما الذي يكشفه للاطمئنان على صحة الجنين؟',
+        en: 'When to schedule a detailed 4D scan and how it reassures expectant parents.',
+      },
+      content: {
+        ar: 'يساعد السونار رباعي الأبعاد في تقييم نمو الجنين وأعضائه بدقة عالية خلال الثلث الثاني من الحمل، مما يمنح الطبيب والأم رؤية مطمئنة ومبكرة للاطمئنان على سلامة الحمل.',
+        en: '4D ultrasound offers high-resolution visualization of fetal anatomy and growth during the second trimester, providing early clinical reassurance.',
+      },
+      image: '/images/cardio-hero-2.jpg',
+      readTime: { ar: '٤ دقائق قراءة', en: '4 min read' },
+      date: { ar: '٢٥ ديسمبر ٢٠٢٦', en: 'Dec 25, 2026' },
+    },
+    {
+      id: 'ob-art-2',
+      category: { ar: 'الخصوبة', en: 'Fertility' },
+      title: {
+        ar: 'متى يجب استشارة طبيب لتأخر الإنجاب؟ الفحوصات الأساسية للزوجين',
+        en: 'When to Seek Fertility Care: Essential Screening for Couples',
+      },
+      excerpt: {
+        ar: 'خطوات علمية بسيطة تبدأ بفحوصات الهرمونات والسونار لوضع خطة علاج واضحة.',
+        en: 'Simple diagnostic steps starting with hormonal and ultrasound checks for a clear plan.',
+      },
+      content: {
+        ar: 'التقييم المبكر لتأخر الإنجاب للزوجين يوفر الكثير من الوقت والقلق. نبدأ في عيادة د. شعلة بفحوصات دقيقة غير معقدة لتحديد السبب بدقة ووضع أنسب خطة علاج.',
+        en: 'Early fertility evaluation saves valuable time and reduces stress. At Dr. Shoala Clinic, straightforward diagnostics pinpoint the cause and guide effective care.',
+      },
+      image: '/images/cardio-article-2.jpg',
+      readTime: { ar: '٥ دقائق قراءة', en: '5 min read' },
+      date: { ar: '١٨ ديسمبر ٢٠٢٦', en: 'Dec 18, 2026' },
+    },
+    {
+      id: 'ob-art-3',
+      category: { ar: 'صحة المرأة', en: 'Women’s Health' },
+      title: {
+        ar: 'متلازمة تكيس المبايض: الأعراض وطرق العلاج الحديثة',
+        en: 'Understanding PCOS: Symptoms and Modern Management',
+      },
+      excerpt: {
+        ar: 'كيف يمكن تنظيم الهرمونات والتبويض بخطة طبية متوازنة وتغذية صحية.',
+        en: 'How balanced medical protocols and nutrition restore regular ovulation.',
+      },
+      content: {
+        ar: 'تعد متلازمة تكيس المبايض من أكثر الحالات شيوعاً، ويمكن السيطرة عليها بفعالية عبر ضبط مقاومة الأنسولين وتنظيم الهرمونات تحت إشراف طبي متخصص.',
+        en: 'PCOS is very common and highly manageable through targeted hormonal balance and metabolic support under specialist supervision.',
+      },
+      image: '/images/cardio-article-1.jpg',
+      readTime: { ar: '٤ دقائق قراءة', en: '4 min read' },
+      date: { ar: '١٠ ديسمبر ٢٠٢٦', en: 'Dec 10, 2026' },
+    },
+  ],
+  testimonialsRow1: [
+    {
+      id: 's1',
+      name: { ar: 'مدام آية محمود', en: 'Aya Mahmoud' },
+      location: { ar: 'الأزاريطة، الإسكندرية', en: 'El-Azarita, Alexandria' },
+      treatment: { ar: 'متابعة حمل وولادة', en: 'Pregnancy & Delivery' },
+      rating: 5,
+      quote: {
+        ar: 'دكتور محمد قمة في الذوق والاحترام، متابعة الحمل كانت مريحة ومطمئنة جداً لحد يوم الولادة.',
+        en: 'Dr. Mohamed is remarkably respectful and reassuring; my entire pregnancy and delivery went smoothly.',
+      },
+    },
+    {
+      id: 's2',
+      name: { ar: 'أ. نوران خالد', en: 'Nouran Khaled' },
+      location: { ar: 'الشاطبي، الإسكندرية', en: 'El-Shatby, Alexandria' },
+      treatment: { ar: 'سونار رباعي الأبعاد', en: '4D Ultrasound' },
+      rating: 5,
+      quote: {
+        ar: 'العيادة نظيفة جداً والمكان مريح في شارع شامبليون، والدكتور بيشرح كل تفصيلة بهدوء.',
+        en: 'Very clean clinic on Champollion St., and the doctor explains every scan detail calmly.',
+      },
+    },
+    {
+      id: 's3',
+      name: { ar: 'مدام سمر عادل', en: 'Samar Adel' },
+      location: { ar: 'كامب شيزار، الإسكندرية', en: 'Camp Caesar, Alexandria' },
+      treatment: { ar: 'علاج تأخر الإنجاب', en: 'Fertility Care' },
+      rating: 5,
+      quote: {
+        ar: 'بفضل الله ثم خطة العلاج مع د. محمد سعيد شعلة ربنا كرمنا بعد صبر، ربنا يباركله.',
+        en: 'Grateful to God and Dr. Mohamed’s clear fertility plan that brought us wonderful news.',
+      },
+    },
+    {
+      id: 's4',
+      name: { ar: 'أ. مي عبد الرحمن', en: 'Mai Abdelrahman' },
+      location: { ar: 'سموحة، الإسكندرية', en: 'Smouha, Alexandria' },
+      treatment: { ar: 'متابعة دورية', en: 'Routine Care' },
+      rating: 5,
+      quote: {
+        ar: 'أمانة علمية والتزام بالمواعيد ومتابعة سريعة لأي استفسار على الواتساب.',
+        en: 'High medical integrity, punctual appointments, and responsive WhatsApp follow-up.',
+      },
+    },
+  ],
+  testimonialsRow2: [
+    {
+      id: 's5',
+      name: { ar: 'مدام ريم حسن', en: 'Reem Hassan' },
+      location: { ar: 'محطة الرمل، الإسكندرية', en: 'Raml Station, Alexandria' },
+      treatment: { ar: 'ولادة قيصرية آمنة', en: 'Safe Delivery' },
+      rating: 5,
+      quote: {
+        ar: 'تجربة ولادة ممتازة بدون ألم واهتمام كبير بصحتي وصحة البيبي بعد العملية.',
+        en: 'Smooth, pain-managed delivery experience with attentive care for both me and my baby.',
+      },
+    },
+    {
+      id: 's6',
+      name: { ar: 'أ. دينا طارق', en: 'Dina Tarek' },
+      location: { ar: 'سبورتنج، الإسكندرية', en: 'Sporting, Alexandria' },
+      treatment: { ar: 'علاج تكيس المبايض', en: 'PCOS Management' },
+      rating: 5,
+      quote: {
+        ar: 'دكتور شاطر جداً وبيسمع للمريضة باهتمام وبيشرح خطة العلاج ببساطة.',
+        en: 'Very skilled doctor who listens attentively and explains the treatment plan clearly.',
+      },
+    },
+    {
+      id: 's7',
+      name: { ar: 'مدام هدى سالم', en: 'Hoda Salem' },
+      location: { ar: 'محرم بك، الإسكندرية', en: 'Moharram Bek, Alexandria' },
+      treatment: { ar: 'منظار رحمي', en: 'Hysteroscopy' },
+      rating: 5,
+      quote: {
+        ar: 'العملية تمت بسهولة وتعافيت بسرعة بفضل الله ثم مهارة دكتور محمد.',
+        en: 'The procedure went smoothly with a fast recovery thanks to Dr. Mohamed’s skill.',
+      },
+    },
+    {
+      id: 's8',
+      name: { ar: 'أ. منة الله مصطفى', en: 'Menna Mostafa' },
+      location: { ar: 'سيدي جابر، الإسكندرية', en: 'Sidi Gaber, Alexandria' },
+      treatment: { ar: 'متابعة حمل', en: 'Prenatal Care' },
+      rating: 5,
+      quote: {
+        ar: 'أفضل دكتور نساء وتوليد في الأزاريطة، راحة نفسية وثقة كبيرة من أول زيارة.',
+        en: 'Best OB/GYN in El-Azarita—complete peace of mind from the very first visit.',
+      },
+    },
+  ],
+  branches: [
+    {
+      id: 'azarita',
+      name: { ar: 'عيادة د. شعلة — الأزاريطة', en: 'Dr. Shoala Clinic — El-Azarita' },
+      address: {
+        ar: '٢٣ شارع شامبليون، الأزاريطة، الإسكندرية',
+        en: '23 Champollion St., Building 23, El-Azarita, Alexandria',
+      },
+      phone: '01006100045',
+      hours: {
+        ar: 'السبت – الخميس: ٥:٠٠ م – ١٠:٠٠ م',
+        en: 'Sat – Thu: 5:00 PM – 10:00 PM',
+      },
+      mapUrl: 'https://maps.google.com/?q=23+Champollion+St,El-Azarita,Alexandria,Egypt',
+    },
+  ],
+  availableSlots: ['05:00 PM', '05:45 PM', '06:30 PM', '07:15 PM', '08:00 PM', '08:45 PM', '09:30 PM'],
+}
+
 /**
  * ============================================================================
  * SYNCHRONIZED DOCTORS REGISTRY
@@ -374,9 +723,15 @@ const alexCarePediatricsConfig: ClinicConfig = {
  */
 export const doctorsRegistry: DoctorDirectoryEntry[] = [
   {
+    slug: 'dr-mohamed-shoala',
+    logoVariant: 'default',
+    featuredTag: { ar: 'الأحدث • الأزاريطة', en: 'Latest • El-Azarita' },
+    config: drShoalaConfig,
+  },
+  {
     slug: 'angel-dental-clinic',
     logoVariant: 'angel',
-    featuredTag: { ar: 'الأحدث • محرم بك', en: 'Latest • Moharram Bek' },
+    featuredTag: { ar: 'محرم بك', en: 'Moharram Bek' },
     config: angelDentalConfig,
   },
   {

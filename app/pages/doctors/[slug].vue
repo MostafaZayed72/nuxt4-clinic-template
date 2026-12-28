@@ -31,6 +31,7 @@ const ogImageBySpecialty: Record<string, string> = {
   dentistry: '/images/og/dentistry.jpg',
   cardiology: '/images/og/cardiology.jpg',
   pediatrics: '/images/og/pediatrics.jpg',
+  gynecology: '/images/og/gynecology.jpg',
 }
 const ogImageUrl = computed(() => {
   const path = ogImageBySpecialty[clinic.value.specialty] || '/images/og/home.jpg'
