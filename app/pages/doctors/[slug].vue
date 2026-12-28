@@ -27,9 +27,14 @@ watch(
 
 const selectedService = ref('')
 const requestUrl = useRequestURL()
+const ogImageBySpecialty: Record<string, string> = {
+  dentistry: '/images/og/dentistry.jpg',
+  cardiology: '/images/og/cardiology.jpg',
+  pediatrics: '/images/og/pediatrics.jpg',
+}
 const ogImageUrl = computed(() => {
-  const path = clinic.value.heroSlides[0]?.image || clinic.value.doctor.photoUrl
-  return path.startsWith('http') ? path : `${requestUrl.origin}${path}`
+  const path = ogImageBySpecialty[clinic.value.specialty] || '/images/og/home.jpg'
+  return `${requestUrl.origin}${path}`
 })
 const pageTitle = computed(() => `${t(clinic.value.clinicName)} | ${t(clinic.value.doctor.name)}`)
 const pageDesc = computed(() => t(clinic.value.tagline))
@@ -42,8 +47,10 @@ useSeoMeta({
   ogType: 'website',
   ogUrl: () => requestUrl.href,
   ogImage: () => ogImageUrl.value,
+  ogImageSecureUrl: () => ogImageUrl.value,
+  ogImageType: 'image/jpeg',
   ogImageWidth: 1200,
-  ogImageHeight: 675,
+  ogImageHeight: 630,
   ogImageAlt: () => pageTitle.value,
   twitterCard: 'summary_large_image',
   twitterTitle: () => pageTitle.value,

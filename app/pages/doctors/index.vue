@@ -82,7 +82,7 @@ const goToPage = (page: number) => {
 }
 
 const requestUrl = useRequestURL()
-const ogImageUrl = computed(() => `${requestUrl.origin}/images/hero-3.jpg`)
+const ogImageUrl = computed(() => `${requestUrl.origin}/images/og/doctors.jpg`)
 const pageTitle = computed(() =>
   locale.value === 'ar'
     ? 'دليل مواقع الأطباء والعيادات | الإسكندرية'
@@ -102,8 +102,10 @@ useSeoMeta({
   ogType: 'website',
   ogUrl: () => requestUrl.href,
   ogImage: () => ogImageUrl.value,
+  ogImageSecureUrl: () => ogImageUrl.value,
+  ogImageType: 'image/jpeg',
   ogImageWidth: 1200,
-  ogImageHeight: 675,
+  ogImageHeight: 630,
   ogImageAlt: () => pageTitle.value,
   twitterCard: 'summary_large_image',
   twitterTitle: () => pageTitle.value,

@@ -153,7 +153,7 @@ const sendLeadWhatsapp = () => {
 }
 
 const requestUrl = useRequestURL()
-const ogImageUrl = computed(() => `${requestUrl.origin}/images/hero-1.jpg`)
+const ogImageUrl = computed(() => `${requestUrl.origin}/images/og/home.jpg`)
 
 useSeoMeta({
   title: () => t(copy.seoTitle),
@@ -163,8 +163,10 @@ useSeoMeta({
   ogType: 'website',
   ogUrl: () => requestUrl.href,
   ogImage: () => ogImageUrl.value,
+  ogImageSecureUrl: () => ogImageUrl.value,
+  ogImageType: 'image/jpeg',
   ogImageWidth: 1200,
-  ogImageHeight: 675,
+  ogImageHeight: 630,
   ogImageAlt: () => t(copy.seoTitle),
   twitterCard: 'summary_large_image',
   twitterTitle: () => t(copy.seoTitle),
