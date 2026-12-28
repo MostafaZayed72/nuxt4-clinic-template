@@ -149,7 +149,7 @@ const sendLeadWhatsapp = () => {
     locale.value === 'ar'
       ? `مرحباً، أرغب في إنشاء موقع إلكتروني لعيادتي:\n- الاسم: ${lead.doctorName}\n- التخصص: ${lead.specialty}\n- الهاتف: ${lead.phone}`
       : `Hello, I would like a custom website for my clinic:\n- Name: ${lead.doctorName}\n- Specialty: ${lead.specialty}\n- Phone: ${lead.phone}`
-  window.open(`https://wa.me/201000000000?text=${encodeURIComponent(msg)}`, '_blank')
+  window.open(`https://wa.me/201099658770?text=${encodeURIComponent(msg)}`, '_blank')
 }
 
 const requestUrl = useRequestURL()
