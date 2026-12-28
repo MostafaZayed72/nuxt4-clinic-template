@@ -73,6 +73,8 @@ const year = new Date().getFullYear()
         <p>© {{ year }} {{ t(clinic.clinicName) }}. {{ t(ui.footer.rights) }}.</p>
         <p>{{ t(clinic.doctor.name) }} — {{ t(clinic.doctor.specialtyLabel) }}</p>
       </div>
+
+      <PoweredByZayedX />
     </div>
   </footer>
 </template>

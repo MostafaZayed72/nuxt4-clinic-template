@@ -319,8 +319,11 @@ useSeoMeta({
       </div>
     </main>
 
-    <footer class="bg-slate-950 text-slate-400 py-8 text-center text-xs border-t border-slate-800">
+    <footer class="bg-slate-950 text-slate-400 py-8 px-4 text-center text-xs border-t border-slate-800">
       <p>© {{ new Date().getFullYear() }} MedicaWeb Alexandria</p>
+      <div class="max-w-7xl mx-auto">
+        <PoweredByZayedX />
+      </div>
     </footer>
   </div>
 </template>
