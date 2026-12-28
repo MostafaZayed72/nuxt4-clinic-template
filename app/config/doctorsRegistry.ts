@@ -202,6 +202,7 @@ const alexHeartConfig: ClinicConfig = {
     {
       id: 'echo',
       icon: 'HeartPulse',
+      image: '/images/cardio-hero-2.jpg',
       title: { ar: 'الموجات الصوتية للقلب (الإيكو)', en: '4D Echocardiography' },
       description: {
         ar: 'تقييم دقيق لعضلة القلب والصمامات وكفاءة الضخ بأحدث أجهزة السونار القلبي.',
@@ -212,6 +213,7 @@ const alexHeartConfig: ClinicConfig = {
     {
       id: 'ecg',
       icon: 'Activity',
+      image: '/images/cardio-article-1.jpg',
       title: { ar: 'رسم القلب الرقمي والهولتر ٢٤ ساعة', en: 'Digital ECG & 24h Holter' },
       description: {
         ar: 'رصد اضطرابات نبضات القلب بدقة عالية في العيادة أو أثناء يومك الطبيعي.',
@@ -222,6 +224,7 @@ const alexHeartConfig: ClinicConfig = {
     {
       id: 'bp',
       icon: 'ShieldCheck',
+      image: '/images/cardio-article-2.jpg',
       title: { ar: 'ضبط ضغط الدم والوقاية المبكرة', en: 'Hypertension & Preventive Care' },
       description: {
         ar: 'بروتوكولات علاجية مخصصة لضبط الضغط والكوليسترول وحماية الشرايين.',
@@ -322,6 +325,7 @@ const alexCarePediatricsConfig: ClinicConfig = {
     {
       id: 'newborn',
       icon: 'HeartPulse',
+      image: '/images/hero-3.jpg',
       title: { ar: 'متابعة حديثي الولادة والنمو', en: 'Newborn & Growth Monitoring' },
       description: { ar: 'فحص دوري لمتابعة الوزن والطول والتطور الحركي للطفل.', en: 'Regular checks for weight, height, and developmental milestones.' },
       duration: { ar: '٢٥ دقيقة', en: '25 mins' },
@@ -329,6 +333,7 @@ const alexCarePediatricsConfig: ClinicConfig = {
     {
       id: 'vaccines',
       icon: 'ShieldCheck',
+      image: '/images/article-3.jpg',
       title: { ar: 'برامج التطعيمات الإضافية', en: 'Immunization Programs' },
       description: { ar: 'توفير التطعيمات الأساسية والإضافية وفق أحدث التوصيات العالمية.', en: 'Core and optional vaccines following international guidelines.' },
       duration: { ar: '١٥ دقيقة', en: '15 mins' },
@@ -336,6 +341,7 @@ const alexCarePediatricsConfig: ClinicConfig = {
     {
       id: 'allergy',
       icon: 'Stethoscope',
+      image: '/images/cardio-hero-1.jpg',
       title: { ar: 'علاج حساسية الصدر والأنف', en: 'Pediatric Respiratory & Allergy Care' },
       description: { ar: 'خطط وقائية وعلاجية آمنة لحماية الطفل طوال فصول السنة.', en: 'Safe preventive and therapeutic respiratory plans year-round.' },
       duration: { ar: '٣٠ دقيقة', en: '30 mins' },

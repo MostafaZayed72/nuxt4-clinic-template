@@ -25,6 +25,7 @@ export interface HeroSlide {
 export interface ServiceItem {
   id: string
   icon: string
+  image?: string
   title: BiText
   description: BiText
   duration: BiText
@@ -235,6 +236,7 @@ export const clinicConfig: ClinicConfig = {
     {
       id: 'endo',
       icon: 'ShieldCheck',
+      image: '/images/article-1.jpg',
       title: {
         ar: 'علاج الجذور وحشو العصب بدون ألم',
         en: 'Painless Root Canal & Endodontics',
@@ -248,6 +250,7 @@ export const clinicConfig: ClinicConfig = {
     {
       id: 'prostho',
       icon: 'Sparkles',
+      image: '/images/article-2.jpg',
       title: {
         ar: 'التركيبات الثابتة (زيركون وإيماكس)',
         en: 'Zirconia & E-Max Fixed Crowns',
@@ -261,6 +264,7 @@ export const clinicConfig: ClinicConfig = {
     {
       id: 'ortho',
       icon: 'Activity',
+      image: '/images/hero-2.jpg',
       title: {
         ar: 'تقويم الأسنان الشفاف والمعدني',
         en: 'Clear Aligners & Orthodontics',
@@ -274,6 +278,7 @@ export const clinicConfig: ClinicConfig = {
     {
       id: 'cosmetic',
       icon: 'HeartPulse',
+      image: '/images/hero-3.jpg',
       title: {
         ar: 'تجميل الأسنان والفينير والابتسامة',
         en: 'Cosmetic Dentistry & Veneers',
@@ -287,6 +292,7 @@ export const clinicConfig: ClinicConfig = {
     {
       id: 'restorative',
       icon: 'ClipboardCheck',
+      image: '/images/hero-1.jpg',
       title: {
         ar: 'الحشوات التجميلية وعلاج التسوس',
         en: 'Aesthetic Composite Restorations',
@@ -300,6 +306,7 @@ export const clinicConfig: ClinicConfig = {
     {
       id: 'pediatric',
       icon: 'Stethoscope',
+      image: '/images/article-3.jpg',
       title: {
         ar: 'أسنان الأطفال والفحص الدوري',
         en: 'Pediatric & Preventive Dentistry',
