@@ -2,8 +2,7 @@
 import { ArrowLeft, ArrowRight, CalendarCheck, ChevronLeft, ChevronRight, MapPin, ShieldCheck, Star } from '@lucide/vue'
 import { Autoplay, EffectFade, Navigation, Pagination } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/vue'
-import { clinicConfig } from '~/config/clinic'
-
+const { clinic } = useActiveClinic()
 const { t, isRtl, locale } = useSiteLocale()
 const modules = [Autoplay, EffectFade, Pagination, Navigation]
 
@@ -29,7 +28,7 @@ const onSlideChange = (swiper: any) => {
       @slide-change="onSlideChange"
       class="hero-swiper relative h-[86vh] min-h-[600px] max-h-[840px] w-full"
     >
-      <SwiperSlide v-for="(slide, idx) in clinicConfig.heroSlides" :key="idx">
+      <SwiperSlide v-for="(slide, idx) in clinic.heroSlides" :key="idx">
         <div class="relative h-full w-full">
           <!-- Background Image with Ken Burns motion -->
           <img
@@ -88,16 +87,16 @@ const onSlideChange = (swiper: any) => {
               <div class="pt-4 flex flex-wrap items-center gap-6 text-sm text-slate-200/90">
                 <div class="flex items-center gap-2">
                   <Star class="w-4 h-4 text-amber-400 fill-amber-400" />
-                  <span class="font-semibold text-white">{{ clinicConfig.doctor.rating }}/5</span>
-                  <span>{{ t(clinicConfig.doctor.specialtyLabel) }}</span>
+                  <span class="font-semibold text-white">{{ clinic.doctor.rating }}/5</span>
+                  <span>{{ t(clinic.doctor.specialtyLabel) }}</span>
                 </div>
                 <div class="flex items-center gap-2">
                   <MapPin class="w-4 h-4 text-[#5EEAD4]" />
-                  <span>{{ t(clinicConfig.contact.city) }}</span>
+                  <span>{{ t(clinic.contact.city) }}</span>
                 </div>
                 <div class="flex items-center gap-2">
                   <ShieldCheck class="w-4 h-4 text-[#5EEAD4]" />
-                  <span>{{ t(clinicConfig.doctor.name) }}</span>
+                  <span>{{ t(clinic.doctor.name) }}</span>
                 </div>
               </div>
             </div>

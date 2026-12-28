@@ -5,6 +5,7 @@ defineProps<{
   specialty: MedicalSpecialty
   logoUrl?: string
   clinicName: string
+  variant?: 'default' | 'angel' | 'dental-smile'
 }>()
 </script>
 
@@ -26,6 +27,12 @@ defineProps<{
       <svg v-if="specialty === 'cardiology'" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
         <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
         <path d="M6.5 11H9l1.5-3 2 6 1.5-3h3.5" />
+      </svg>
+      <!-- Angel Dental Clinic: Tooth + Wing + Halo -->
+      <svg v-else-if="specialty === 'dentistry' && variant === 'angel'" class="w-7 h-7" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="15" cy="4.2" rx="4.5" ry="1.4" stroke="#FDE68A" stroke-width="1.6" />
+        <path d="M9.5 11.5C6.5 10.5 4.2 8.8 3 6.5c.8 2.6 2.1 4.4 4.2 5.7-1.6-.2-3-.7-4.2-1.5 1 2 2.6 3.4 5 4.1" stroke="#FDE68A" stroke-width="1.5" />
+        <path d="M11 8.5c-2.2 0-3.5 1.8-3.5 4.3 0 2.1 1 3.7 1.6 5.4.6 1.7 1.1 5.6 2.5 5.6 1.1 0 1.6-2.6 2.3-4.1.3-.8.9-1.2 1.8-1.2s1.5.4 1.8 1.2c.7 1.5 1.2 4.1 2.3 4.1 1.4 0 1.9-3.9 2.5-5.6.6-1.7 1.6-3.3 1.6-5.4 0-2.5-1.3-4.3-3.5-4.3-1.6 0-2.8.9-4.7.9s-3.1-.9-4.7-.9Z" />
       </svg>
       <!-- Dentistry (El Sheikh Dental Emblem) -->
       <svg v-else-if="specialty === 'dentistry'" class="w-7 h-7" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">

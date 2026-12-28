@@ -1,17 +1,17 @@
 <script setup lang="ts">
 import { Quote, Star } from '@lucide/vue'
-import { clinicConfig } from '~/config/clinic'
 
+const { clinic } = useActiveClinic()
 const { t, ui, locale } = useSiteLocale()
 
 const row1Doubled = computed(() => [
-  ...clinicConfig.testimonialsRow1,
-  ...clinicConfig.testimonialsRow1,
+  ...clinic.value.testimonialsRow1,
+  ...clinic.value.testimonialsRow1,
 ])
 
 const row2Doubled = computed(() => [
-  ...clinicConfig.testimonialsRow2,
-  ...clinicConfig.testimonialsRow2,
+  ...clinic.value.testimonialsRow2,
+  ...clinic.value.testimonialsRow2,
 ])
 </script>
 

@@ -12,8 +12,8 @@ import {
   Phone,
   Send,
 } from '@lucide/vue'
-import { clinicConfig } from '~/config/clinic'
 
+const { clinic } = useActiveClinic()
 const props = defineProps<{
   selectedService?: string
 }>()
@@ -23,8 +23,8 @@ const { t, ui, locale, isRtl } = useSiteLocale()
 const activeTab = ref<'booking' | 'contact'>('booking')
 
 // Booking state
-const selectedBranchId = ref(clinicConfig.branches[0]?.id ?? 'smouha')
-const selectedTime = ref(clinicConfig.availableSlots[2] ?? '04:00 PM')
+const selectedBranchId = ref(clinic.value.branches[0]?.id ?? 'main')
+const selectedTime = ref(clinic.value.availableSlots[2] ?? clinic.value.availableSlots[0] ?? '04:00 PM')
 const patientName = ref('')
 const patientPhone = ref('')
 const visitNotes = ref('')
@@ -112,7 +112,7 @@ const formattedSelectedDate = computed(() => {
 })
 
 const selectedBranch = computed(() => {
-  return clinicConfig.branches.find((b) => b.id === selectedBranchId.value) ?? clinicConfig.branches[0]
+  return clinic.value.branches.find((b) => b.id === selectedBranchId.value) ?? clinic.value.branches[0]
 })
 
 const submitBooking = () => {
@@ -124,9 +124,9 @@ const whatsappBookingUrl = computed(() => {
   const branchName = selectedBranch.value ? t(selectedBranch.value.name) : ''
   const msg =
     locale.value === 'ar'
-      ? `مرحباً د. ${clinicConfig.doctor.name.ar}، أرغب في تأكيد حجز موعد:\n- الاسم: ${patientName.value}\n- الهاتف: ${patientPhone.value}\n- الفرع: ${branchName}\n- التاريخ: ${formattedSelectedDate.value}\n- الوقت: ${selectedTime.value}${visitNotes.value ? `\n- السبب: ${visitNotes.value}` : ''}`
-      : `Hello ${clinicConfig.doctor.name.en} Clinic, I would like to confirm my appointment:\n- Name: ${patientName.value}\n- Phone: ${patientPhone.value}\n- Branch: ${branchName}\n- Date: ${formattedSelectedDate.value}\n- Time: ${selectedTime.value}${visitNotes.value ? `\n- Reason: ${visitNotes.value}` : ''}`
-  return `https://wa.me/${clinicConfig.contact.whatsapp}?text=${encodeURIComponent(msg)}`
+      ? `مرحباً د. ${clinic.value.doctor.name.ar}، أرغب في تأكيد حجز موعد:\n- الاسم: ${patientName.value}\n- الهاتف: ${patientPhone.value}\n- الفرع: ${branchName}\n- التاريخ: ${formattedSelectedDate.value}\n- الوقت: ${selectedTime.value}${visitNotes.value ? `\n- السبب: ${visitNotes.value}` : ''}`
+      : `Hello ${clinic.value.doctor.name.en} Clinic, I would like to confirm my appointment:\n- Name: ${patientName.value}\n- Phone: ${patientPhone.value}\n- Branch: ${branchName}\n- Date: ${formattedSelectedDate.value}\n- Time: ${selectedTime.value}${visitNotes.value ? `\n- Reason: ${visitNotes.value}` : ''}`
+  return `https://wa.me/${clinic.value.contact.whatsapp}?text=${encodeURIComponent(msg)}`
 })
 
 // Contact Form State
@@ -247,7 +247,7 @@ const submitContact = () => {
                 </label>
                 <div class="grid sm:grid-cols-2 gap-3">
                   <button
-                    v-for="branch in clinicConfig.branches"
+                    v-for="branch in clinic.branches"
                     :key="branch.id"
                     type="button"
                     @click="selectedBranchId = branch.id"
@@ -337,7 +337,7 @@ const submitContact = () => {
                     </label>
                     <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-2 gap-2">
                       <button
-                        v-for="slot in clinicConfig.availableSlots"
+                        v-for="slot in clinic.availableSlots"
                         :key="slot"
                         type="button"
                         @click="selectedTime = slot"

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Mail, MapPin, Phone } from '@lucide/vue'
-import { clinicConfig } from '~/config/clinic'
 
+const { clinic, logoVariant } = useActiveClinic()
 const { t, ui } = useSiteLocale()
 const year = new Date().getFullYear()
 </script>
@@ -14,21 +14,22 @@ const year = new Date().getFullYear()
         <div class="md:col-span-5 space-y-4">
           <div class="flex items-center gap-3">
             <ClinicLogo
-              :specialty="clinicConfig.specialty"
-              :logo-url="clinicConfig.logoUrl"
-              :clinic-name="t(clinicConfig.clinicName)"
+              :specialty="clinic.specialty"
+              :logo-url="clinic.logoUrl"
+              :clinic-name="t(clinic.clinicName)"
+              :variant="logoVariant"
             />
             <div>
               <span class="block font-bold text-lg text-white">
-                {{ t(clinicConfig.clinicName) }}
+                {{ t(clinic.clinicName) }}
               </span>
               <span class="block text-xs text-slate-400">
-                {{ t(clinicConfig.doctor.name) }}
+                {{ t(clinic.doctor.name) }}
               </span>
             </div>
           </div>
           <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
-            {{ t(clinicConfig.tagline) }}
+            {{ t(clinic.tagline) }}
           </p>
         </div>
 
@@ -54,23 +55,23 @@ const year = new Date().getFullYear()
           <div class="space-y-2.5 text-sm">
             <p class="flex items-center gap-2.5">
               <MapPin class="w-4 h-4 text-[#2DD4BF] shrink-0" />
-              <span>{{ t(clinicConfig.contact.city) }}</span>
+              <span>{{ t(clinic.contact.city) }}</span>
             </p>
-            <a :href="`tel:${clinicConfig.contact.phone}`" dir="ltr" class="flex items-center gap-2.5 hover:text-[#2DD4BF]">
+            <a :href="`tel:${clinic.contact.phone}`" dir="ltr" class="flex items-center gap-2.5 hover:text-[#2DD4BF]">
               <Phone class="w-4 h-4 text-[#2DD4BF] shrink-0" />
-              <span>{{ clinicConfig.contact.phone }}</span>
+              <span>{{ clinic.contact.phone }}</span>
             </a>
-            <a :href="`mailto:${clinicConfig.contact.email}`" dir="ltr" class="flex items-center gap-2.5 hover:text-[#2DD4BF]">
+            <a :href="`mailto:${clinic.contact.email}`" dir="ltr" class="flex items-center gap-2.5 hover:text-[#2DD4BF]">
               <Mail class="w-4 h-4 text-[#2DD4BF] shrink-0" />
-              <span>{{ clinicConfig.contact.email }}</span>
+              <span>{{ clinic.contact.email }}</span>
             </a>
           </div>
         </div>
       </div>
 
       <div class="mt-12 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-        <p>© {{ year }} {{ t(clinicConfig.clinicName) }}. {{ t(ui.footer.rights) }}.</p>
-        <p>{{ t(clinicConfig.doctor.name) }} — {{ t(clinicConfig.doctor.specialtyLabel) }}</p>
+        <p>© {{ year }} {{ t(clinic.clinicName) }}. {{ t(ui.footer.rights) }}.</p>
+        <p>{{ t(clinic.doctor.name) }} — {{ t(clinic.doctor.specialtyLabel) }}</p>
       </div>
     </div>
   </footer>

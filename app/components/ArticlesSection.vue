@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { ArrowLeft, ArrowRight, BookOpen, Calendar, Clock, X } from '@lucide/vue'
-import { clinicConfig, type ArticleItem } from '~/config/clinic'
+import type { ArticleItem } from '~/config/clinic'
 
+const { clinic } = useActiveClinic()
 const { t, ui, isRtl } = useSiteLocale()
 
 const activeArticle = ref<ArticleItem | null>(null)
@@ -26,7 +27,7 @@ const activeArticle = ref<ArticleItem | null>(null)
       <!-- Articles Grid -->
       <div class="grid md:grid-cols-3 gap-7">
         <article
-          v-for="(article, idx) in clinicConfig.articles"
+          v-for="(article, idx) in clinic.articles"
           :key="article.id"
           data-aos="fade-up"
           :data-aos-delay="idx * 90"

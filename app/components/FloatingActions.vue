@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ArrowUp, MessageCircle } from '@lucide/vue'
-import { clinicConfig } from '~/config/clinic'
 
+const { clinic } = useActiveClinic()
 const { t, ui, locale } = useSiteLocale()
 
 const scrollPercent = ref(0)
@@ -17,9 +17,9 @@ const dashOffset = computed(() => {
 const whatsappHref = computed(() => {
   const text =
     locale.value === 'ar'
-      ? `مرحباً، أود الاستفسار وحجز موعد في ${clinicConfig.clinicName.ar}`
-      : `Hello, I would like to inquire and book an appointment at ${clinicConfig.clinicName.en}`
-  return `https://wa.me/${clinicConfig.contact.whatsapp}?text=${encodeURIComponent(text)}`
+      ? `مرحباً، أود الاستفسار وحجز موعد في ${clinic.value.clinicName.ar}`
+      : `Hello, I would like to inquire and book an appointment at ${clinic.value.clinicName.en}`
+  return `https://wa.me/${clinic.value.contact.whatsapp}?text=${encodeURIComponent(text)}`
 })
 
 const handleScroll = () => {

@@ -10,8 +10,8 @@ import {
   Sparkles,
   Stethoscope,
 } from '@lucide/vue'
-import { clinicConfig } from '~/config/clinic'
 
+const { clinic } = useActiveClinic()
 const emit = defineEmits<{
   selectService: [serviceTitle: string]
 }>()
@@ -53,7 +53,7 @@ const handleBookService = (title: string) => {
       <!-- Services Grid -->
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <article
-          v-for="(service, idx) in clinicConfig.services"
+          v-for="(service, idx) in clinic.services"
           :key="service.id"
           data-aos="fade-up"
           :data-aos-delay="idx * 80"

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { CalendarCheck, Globe, Menu, Moon, Sun, X } from '@lucide/vue'
-import { clinicConfig } from '~/config/clinic'
 
+const { clinic, logoVariant } = useActiveClinic()
 const { t, ui, toggleLocale } = useSiteLocale()
 const { isDark, toggleTheme } = useSiteTheme()
 
@@ -44,14 +44,15 @@ onUnmounted(() => {
       <!-- Brand / Logo Only -->
       <a
         href="#hero"
-        :aria-label="t(clinicConfig.clinicName)"
-        :title="t(clinicConfig.clinicName)"
+        :aria-label="t(clinic.clinicName)"
+        :title="t(clinic.clinicName)"
         class="flex items-center group shrink-0"
       >
         <ClinicLogo
-          :specialty="clinicConfig.specialty"
-          :logo-url="clinicConfig.logoUrl"
-          :clinic-name="t(clinicConfig.clinicName)"
+          :specialty="clinic.specialty"
+          :logo-url="clinic.logoUrl"
+          :clinic-name="t(clinic.clinicName)"
+          :variant="logoVariant"
         />
       </a>
 
