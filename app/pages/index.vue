@@ -487,5 +487,10 @@ useSeoMeta({
         <PoweredByZayedX />
       </div>
     </footer>
+
+    <FloatingActions
+      whatsapp-number="201099658770"
+      :whatsapp-message="locale === 'ar' ? 'مرحباً، أرغب في إنشاء موقع إلكتروني احترافي لعيادتي' : 'Hello, I would like to build a custom website for my clinic'"
+    />
   </div>
 </template>
