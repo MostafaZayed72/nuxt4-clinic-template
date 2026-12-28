@@ -3,6 +3,72 @@ import { Award, CheckCircle2, Star, Users } from '@lucide/vue'
 
 const { clinic } = useActiveClinic()
 const { t, ui } = useSiteLocale()
+
+const statsRef = ref<HTMLElement | null>(null)
+const hasAnimated = ref(false)
+
+const displayExp = ref(0)
+const displayPatients = ref(0)
+const displayProcedures = ref(0)
+const displayRating = ref(0)
+
+const parseNumber = (val: string | number): number => {
+  if (typeof val === 'number') return val
+  const num = Number(String(val).replace(/[^0-9.]/g, ''))
+  return Number.isFinite(num) ? num : 0
+}
+
+const hasPlus = (val: string | number): boolean => String(val).includes('+')
+
+const startCountUp = () => {
+  if (hasAnimated.value) return
+  hasAnimated.value = true
+
+  const targetExp = parseNumber(clinic.value.doctor.experienceYears)
+  const targetPatients = parseNumber(clinic.value.doctor.patientsCount)
+  const targetProcedures = parseNumber(clinic.value.doctor.proceduresCount)
+  const targetRating = parseNumber(clinic.value.doctor.rating)
+
+  const duration = 1600
+  const start = performance.now()
+
+  const step = (now: number) => {
+    const elapsed = now - start
+    const progress = Math.min(1, elapsed / duration)
+    // Ease-out cubic for smooth deceleration
+    const eased = 1 - Math.pow(1 - progress, 3)
+
+    displayExp.value = Math.round(targetExp * eased)
+    displayPatients.value = Math.round(targetPatients * eased)
+    displayProcedures.value = Math.round(targetProcedures * eased)
+    displayRating.value = Number((targetRating * eased).toFixed(1))
+
+    if (progress < 1) {
+      requestAnimationFrame(step)
+    } else {
+      displayExp.value = targetExp
+      displayPatients.value = targetPatients
+      displayProcedures.value = targetProcedures
+      displayRating.value = targetRating
+    }
+  }
+
+  requestAnimationFrame(step)
+}
+
+onMounted(() => {
+  if (!statsRef.value) return
+  const observer = new IntersectionObserver(
+    (entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        startCountUp()
+        observer.disconnect()
+      }
+    },
+    { threshold: 0.25 },
+  )
+  observer.observe(statsRef.value)
+})
 </script>
 
 <template>
@@ -76,35 +142,38 @@ const { t, ui } = useSiteLocale()
             </ul>
           </div>
 
-          <!-- Stats Grid -->
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-slate-200 dark:border-slate-800">
+          <!-- Animated Scroll-Triggered Stats Grid -->
+          <div
+            ref="statsRef"
+            class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-slate-200 dark:border-slate-800"
+          >
             <div class="rounded-2xl bg-[#FAF9F6] dark:bg-[#131C26] p-4 border border-slate-200/60 dark:border-slate-800">
-              <p class="text-2xl sm:text-3xl font-bold text-[#0F6B6E] dark:text-[#2DD4BF]">
-                +{{ clinic.doctor.experienceYears }}
+              <p class="text-2xl sm:text-3xl font-bold text-[#0F6B6E] dark:text-[#2DD4BF] tabular-nums">
+                +{{ displayExp }}
               </p>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
                 {{ t(ui.about.experienceLabel) }}
               </p>
             </div>
             <div class="rounded-2xl bg-[#FAF9F6] dark:bg-[#131C26] p-4 border border-slate-200/60 dark:border-slate-800">
-              <p class="text-2xl sm:text-3xl font-bold text-[#0F6B6E] dark:text-[#2DD4BF]">
-                {{ clinic.doctor.patientsCount }}
+              <p class="text-2xl sm:text-3xl font-bold text-[#0F6B6E] dark:text-[#2DD4BF] tabular-nums">
+                {{ hasPlus(clinic.doctor.patientsCount) ? '+' : '' }}{{ displayPatients.toLocaleString('en-US') }}
               </p>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
                 {{ t(ui.about.patientsLabel) }}
               </p>
             </div>
             <div class="rounded-2xl bg-[#FAF9F6] dark:bg-[#131C26] p-4 border border-slate-200/60 dark:border-slate-800">
-              <p class="text-2xl sm:text-3xl font-bold text-[#0F6B6E] dark:text-[#2DD4BF]">
-                {{ clinic.doctor.proceduresCount }}
+              <p class="text-2xl sm:text-3xl font-bold text-[#0F6B6E] dark:text-[#2DD4BF] tabular-nums">
+                {{ hasPlus(clinic.doctor.proceduresCount) ? '+' : '' }}{{ displayProcedures.toLocaleString('en-US') }}
               </p>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
                 {{ t(ui.about.proceduresLabel) }}
               </p>
             </div>
             <div class="rounded-2xl bg-[#FAF9F6] dark:bg-[#131C26] p-4 border border-slate-200/60 dark:border-slate-800">
-              <p class="text-2xl sm:text-3xl font-bold text-[#C89B54] flex items-center gap-1">
-                <span>{{ clinic.doctor.rating }}</span>
+              <p class="text-2xl sm:text-3xl font-bold text-[#C89B54] flex items-center gap-1 tabular-nums">
+                <span>{{ displayRating.toFixed(1) }}</span>
                 <Users class="w-5 h-5" />
               </p>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
