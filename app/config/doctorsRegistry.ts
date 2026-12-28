@@ -81,7 +81,7 @@ const angelDentalConfig: ClinicConfig = {
       image: '/images/hero-2.jpg',
       eyebrow: { ar: 'التشخيص الرقمي والتقويم الشفاف', en: 'Digital Scanning & Clear Aligners' },
       headline: {
-        ar: 'تقنيات ٣D حديثة لتصميم الابتسامة وتقويم الأسنان بدقة',
+        ar: 'تقنيات 3D حديثة لتصميم الابتسامة وتقويم الأسنان بدقة',
         en: 'Modern 3D Technology for Smile Design & Precision Alignment',
       },
       subheadline: {
