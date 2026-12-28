@@ -115,9 +115,14 @@ const selectedBranch = computed(() => {
   return clinic.value.branches.find((b) => b.id === selectedBranchId.value) ?? clinic.value.branches[0]
 })
 
-const submitBooking = () => {
+const bookingSuccessRef = ref<HTMLElement | null>(null)
+const contactSuccessRef = ref<HTMLElement | null>(null)
+
+const submitBooking = async () => {
   if (!patientName.value.trim() || !patientPhone.value.trim()) return
   bookingConfirmed.value = true
+  await nextTick()
+  bookingSuccessRef.value?.scrollIntoView({ behavior: 'smooth', block: 'center' })
 }
 
 const whatsappBookingUrl = computed(() => {
@@ -138,9 +143,11 @@ const contactForm = reactive({
 })
 const contactSent = ref(false)
 
-const submitContact = () => {
+const submitContact = async () => {
   if (!contactForm.name.trim() || !contactForm.message.trim()) return
   contactSent.value = true
+  await nextTick()
+  contactSuccessRef.value?.scrollIntoView({ behavior: 'smooth', block: 'center' })
 }
 </script>
 
@@ -201,6 +208,7 @@ const submitContact = () => {
             <!-- Success State -->
             <div
               v-if="bookingConfirmed"
+              ref="bookingSuccessRef"
               class="rounded-2xl bg-white dark:bg-slate-900 p-8 text-center space-y-5 border border-emerald-200 dark:border-emerald-900/60"
             >
               <div class="mx-auto h-14 w-14 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
@@ -414,6 +422,7 @@ const submitContact = () => {
           <div v-else>
             <div
               v-if="contactSent"
+              ref="contactSuccessRef"
               class="rounded-2xl bg-white dark:bg-slate-900 p-8 text-center space-y-4 border border-emerald-200 dark:border-emerald-900/60"
             >
               <CheckCircle2 class="w-12 h-12 text-emerald-500 mx-auto" />
