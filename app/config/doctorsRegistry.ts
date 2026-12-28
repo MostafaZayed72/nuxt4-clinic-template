@@ -392,7 +392,7 @@ const drShoalaConfig: ClinicConfig = {
       ar: 'خبرة متميزة في متابعة الحمل الطبيعي وعالي الخطورة بأحدث أجهزة السونار رباعي الأبعاد، والولادة الآمنة بدون ألم، وتشخيص وعلاج تأخر الإنجاب للزوجين ومناظير النساء بأعلى معايير الأمان والرعاية في قلب الأزاريطة بالإسكندرية.',
       en: 'Dedicated specialist in high-risk and routine prenatal care with 4D ultrasound, safe painless delivery, couples fertility management, and gynecologic endoscopy in El-Azarita, Alexandria.',
     },
-    photoUrl: '/images/doctor-male.jpg',
+    photoUrl: '/images/dr-shoala-portrait.jpg',
     experienceYears: 13,
     patientsCount: '+10,500',
     proceduresCount: '+4,200',
