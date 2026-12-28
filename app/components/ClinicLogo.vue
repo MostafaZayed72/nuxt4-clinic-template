@@ -27,9 +27,11 @@ defineProps<{
         <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
         <path d="M6.5 11H9l1.5-3 2 6 1.5-3h3.5" />
       </svg>
-      <!-- Dentistry -->
-      <svg v-else-if="specialty === 'dentistry'" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M7 3c-2.5 0-4 2-4 5 0 2.5 1.2 4.2 1.8 6 .6 1.8 1.2 7 2.7 7 1.3 0 1.8-3.2 2.5-5 .4-1 1-1.5 2-1.5s1.6.5 2 1.5c.7 1.8 1.2 5 2.5 5 1.5 0 2.1-5.2 2.7-7 .6-1.8 1.8-3.5 1.8-6 0-3-1.5-5-4-5-1.8 0-3.2 1-5 1-1.8 0-3.2-1-5-1Z" />
+      <!-- Dentistry (El Sheikh Dental Emblem) -->
+      <svg v-else-if="specialty === 'dentistry'" class="w-7 h-7" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8.5 4.5C5.6 4.5 4 6.8 4 10c0 2.7 1.3 4.6 2 6.8.7 2.2 1.3 7.2 3 7.2 1.4 0 2-3.4 2.8-5.3.4-1 1.1-1.6 2.2-1.6s1.8.6 2.2 1.6c.8 1.9 1.4 5.3 2.8 5.3 1.7 0 2.3-5 3-7.2.7-2.2 2-4.1 2-6.8 0-3.2-1.6-5.5-4.5-5.5-2 0-3.5 1.1-5.5 1.1S10.5 4.5 8.5 4.5Z" />
+        <path d="M9.5 10.5c1.3 1.1 3.1 1.5 4.5 1.5s3.2-.4 4.5-1.5" stroke="#FDE68A" stroke-width="1.6" />
+        <path d="M22.5 3.5v3M21 5h3" stroke="#FDE68A" stroke-width="1.6" />
       </svg>
       <!-- Ophthalmology -->
       <svg v-else-if="specialty === 'ophthalmology'" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">

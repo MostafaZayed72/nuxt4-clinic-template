@@ -1,11 +1,17 @@
 <script setup lang="ts">
-import { ArrowLeft, ArrowRight, CalendarCheck, ChevronLeft, ChevronRight, ShieldCheck, Star } from '@lucide/vue'
+import { ArrowLeft, ArrowRight, CalendarCheck, ChevronLeft, ChevronRight, MapPin, ShieldCheck, Star } from '@lucide/vue'
 import { Autoplay, EffectFade, Navigation, Pagination } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/vue'
 import { clinicConfig } from '~/config/clinic'
 
 const { t, isRtl, locale } = useSiteLocale()
 const modules = [Autoplay, EffectFade, Pagination, Navigation]
+
+const activeIndex = ref(0)
+
+const onSlideChange = (swiper: any) => {
+  activeIndex.value = swiper.realIndex ?? 0
+}
 </script>
 
 <template>
@@ -16,41 +22,42 @@ const modules = [Autoplay, EffectFade, Pagination, Navigation]
       :slides-per-view="1"
       :loop="true"
       effect="fade"
-      :speed="900"
-      :autoplay="{ delay: 5500, disableOnInteraction: false, pauseOnMouseEnter: true }"
+      :speed="1000"
+      :autoplay="{ delay: 4800, disableOnInteraction: false, pauseOnMouseEnter: true }"
       :pagination="{ clickable: true }"
       :navigation="{ nextEl: '.hero-next', prevEl: '.hero-prev' }"
-      class="hero-swiper relative h-[84vh] min-h-[580px] max-h-[820px] w-full"
+      @slide-change="onSlideChange"
+      class="hero-swiper relative h-[86vh] min-h-[600px] max-h-[840px] w-full"
     >
       <SwiperSlide v-for="(slide, idx) in clinicConfig.heroSlides" :key="idx">
         <div class="relative h-full w-full">
-          <!-- Background Image -->
+          <!-- Background Image with Ken Burns motion -->
           <img
             :src="slide.image"
             :alt="t(slide.headline)"
-            class="absolute inset-0 h-full w-full object-cover object-center scale-105 transition-transform duration-[6000ms] ease-out"
+            class="hero-slide-img absolute inset-0 h-full w-full object-cover object-center"
           >
-          <!-- Editorial Gradient Overlay -->
+          <!-- Rich Editorial Gradient Overlay -->
           <div
             class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/55 to-slate-950/25"
           />
 
           <!-- Content Container -->
           <div class="relative z-10 h-full max-w-7xl mx-auto px-4 sm:px-6 md:px-16 lg:px-20 flex items-center">
-            <div class="max-w-2xl space-y-6 pt-8">
+            <div class="max-w-2xl space-y-6 pt-6">
               <p class="text-sm sm:text-base font-semibold tracking-wide text-[#5EEAD4] uppercase">
                 {{ t(slide.eyebrow) }}
               </p>
 
               <h1
                 v-if="idx === 0"
-                class="text-3xl sm:text-5xl lg:text-[3.25rem] font-bold text-white leading-[1.2]"
+                class="text-3xl sm:text-5xl lg:text-[3.25rem] font-bold text-white leading-[1.22]"
               >
                 {{ t(slide.headline) }}
               </h1>
               <h2
                 v-else
-                class="text-3xl sm:text-5xl lg:text-[3.25rem] font-bold text-white leading-[1.2]"
+                class="text-3xl sm:text-5xl lg:text-[3.25rem] font-bold text-white leading-[1.22]"
               >
                 {{ t(slide.headline) }}
               </h2>
@@ -85,8 +92,12 @@ const modules = [Autoplay, EffectFade, Pagination, Navigation]
                   <span>{{ t(clinicConfig.doctor.specialtyLabel) }}</span>
                 </div>
                 <div class="flex items-center gap-2">
-                  <ShieldCheck class="w-4 h-4 text-[#5EEAD4]" />
+                  <MapPin class="w-4 h-4 text-[#5EEAD4]" />
                   <span>{{ t(clinicConfig.contact.city) }}</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <ShieldCheck class="w-4 h-4 text-[#5EEAD4]" />
+                  <span>{{ t(clinicConfig.doctor.name) }}</span>
                 </div>
               </div>
             </div>
@@ -111,6 +122,16 @@ const modules = [Autoplay, EffectFade, Pagination, Navigation]
         <ChevronLeft v-if="isRtl" class="w-5 h-5" />
         <ChevronRight v-else class="w-5 h-5" />
       </button>
+
+      <!-- Slide Counter Pill -->
+      <div
+        dir="ltr"
+        class="hidden sm:flex items-center gap-2 absolute bottom-6 end-6 z-20 rounded-full bg-slate-950/55 backdrop-blur-md border border-white/15 px-3.5 py-1.5 text-xs font-semibold text-white/90"
+      >
+        <span>0{{ activeIndex + 1 }}</span>
+        <span class="text-white/40">/</span>
+        <span class="text-white/60">0{{ clinicConfig.heroSlides.length }}</span>
+      </div>
     </Swiper>
   </section>
 </template>

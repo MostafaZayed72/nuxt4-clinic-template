@@ -70,7 +70,7 @@ export interface ClinicConfig {
     title: BiText
     specialtyLabel: BiText
     bio: BiText
-    /** Defaults to professional model portrait if doctor has no photo */
+    /** Modest hijabi portrait or professional clinic photo */
     photoUrl: string
     experienceYears: number
     patientsCount: string
@@ -95,67 +95,67 @@ export interface ClinicConfig {
 
 /**
  * ============================================================================
- * CENTRAL CLINIC CONFIGURATION
- * To customize for a new Alexandria doctor, update only this file and images.
+ * EL SHEIKH DENTAL CLINICS — DR. MARWA MOHAMED EL-SHEIKH
+ * 44 Saad Zaghloul St, Raml Station, Alexandria, Egypt
  * ============================================================================
  */
 export const clinicConfig: ClinicConfig = {
-  specialty: 'cardiology',
+  specialty: 'dentistry',
   clinicName: {
-    ar: 'عيادات ألكس هارت التخصصية',
-    en: 'AlexHeart Specialist Clinic',
+    ar: 'عيادات الشيخ التخصصية للأسنان',
+    en: 'El Sheikh Dental Clinics',
   },
   tagline: {
-    ar: 'رعاية قلبية دقيقة بمعايير عالمية في قلب الإسكندرية',
-    en: 'Precision Cardiovascular Care in the Heart of Alexandria',
+    ar: 'ابتسامة صحية ومستقبل مشرق بأحدث تقنيات تجميل وتقويم الأسنان في قلب الإسكندرية',
+    en: 'Healthy Smiles, Bright Futures — Cosmetic & Orthodontic Dentistry in Alexandria',
   },
-  logoUrl: '', // Auto-uses custom Cardiology SVG logo when empty
+  logoUrl: '', // Uses bespoke El Sheikh Dental SVG emblem
 
   doctor: {
     name: {
-      ar: 'د. طارق المنصوري',
-      en: 'Dr. Tarek El-Mansoury',
+      ar: 'د. مروة محمد الشيخ',
+      en: 'Dr. Marwa Mohamed El-Sheikh',
     },
     title: {
-      ar: 'استشاري أمراض القلب والقسطرة العلاجية',
-      en: 'Consultant of Cardiology & Interventional Catheterization',
+      ar: 'استشاري الحشو والتركيبات الثابتة وعلاج الجذور وتجميل وتقويم الأسنان',
+      en: 'Consultant of Restorative Dentistry, Fixed Prosthodontics, Endodontics & Orthodontics',
     },
     specialtyLabel: {
-      ar: 'أمراض القلب والأوعية الدموية',
-      en: 'Cardiology & Vascular Medicine',
+      ar: 'تجميل وتقويم وعلاج الأسنان',
+      en: 'Cosmetic & Orthodontic Dentistry',
     },
     bio: {
-      ar: 'خبرة تمتد لأكثر من ١٨ عاماً في تشخيص وعلاج أمراض القلب والشرايين التاجية، مع الاعتماد على أحدث تقنيات الإيكو رباعي الأبعاد والمتابعة الوقائية الدقيقة لمرضى الضغط والسكري في الإسكندرية.',
-      en: 'Over 18 years of clinical excellence in diagnosing and treating coronary artery disease, utilizing 4D echocardiography and personalized preventive care for hypertension and heart health in Alexandria.',
+      ar: 'خبرة متميزة في تجميل وتقويم الأسنان وعلاج الجذور بدون ألم، مع التركيز على الحفاظ على الأسنان الطبيعية والتركيبات الثابتة الدقيقة. نقدم رعاية متكاملة للأطفال والكبار في بيئة هادئة ومعقمة بالكامل في محطة الرمل بالإسكندرية.',
+      en: 'Dedicated specialist in painless endodontics, natural-looking restorations, cosmetic smile design, and orthodontics. Delivering gentle, thoroughly sterilized care for children and adults in the heart of Raml Station, Alexandria.',
     },
     photoUrl: '/images/doctor-portrait.jpg',
-    experienceYears: 18,
-    patientsCount: '+14,500',
-    proceduresCount: '+3,200',
+    experienceYears: 14,
+    patientsCount: '+9,800',
+    proceduresCount: '+4,500',
     rating: '4.9',
     credentials: [
       {
-        ar: 'دكتوراه أمراض القلب والأوعية الدموية - جامعة الإسكندرية',
-        en: 'MD in Cardiology & Vascular Medicine — Alexandria University',
+        ar: 'استشاري الحشو والتركيبات الثابتة وعلاج الجذور',
+        en: 'Consultant of Restorative Dentistry, Prosthodontics & Endodontics',
       },
       {
-        ar: 'زمالة الجمعية الأوروبية لأمراض القلب (FESC)',
-        en: 'Fellow of the European Society of Cardiology (FESC)',
+        ar: 'تخصص تجميل الأسنان وتصميم الابتسامة الرقمية (DSD)',
+        en: 'Specialist in Cosmetic Dentistry & Digital Smile Design',
       },
       {
-        ar: 'عضو جمعية القسطرة القلبية التداخلية',
-        en: 'Member of the Interventional Cardiology Society',
+        ar: 'تقويم الأسنان الشفاف والمعدني للأطفال والبالغين',
+        en: 'Clear & Fixed Orthodontics for Children and Adults',
       },
     ],
   },
 
   contact: {
-    phone: '+20 122 456 7890',
-    whatsapp: '201224567890',
-    email: 'care@alexheart-clinic.eg',
+    phone: '+20 155 414 7995',
+    whatsapp: '201554147995',
+    email: 'drelsheikhdentalcenter@gmail.com',
     city: {
-      ar: 'الإسكندرية، مصر',
-      en: 'Alexandria, Egypt',
+      ar: 'محطة الرمل، الإسكندرية',
+      en: 'Raml Station, Alexandria',
     },
   },
 
@@ -163,235 +163,258 @@ export const clinicConfig: ClinicConfig = {
     {
       image: '/images/hero-1.jpg',
       eyebrow: {
-        ar: 'الإسكندرية • سموحة ورشدي',
-        en: 'Alexandria • Smouha & Roushdy',
+        ar: 'محطة الرمل • ٤٤ ش سعد زغلول',
+        en: 'Raml Station • 44 Saad Zaghloul St.',
       },
       headline: {
-        ar: 'صحة قلبك تستحق تشخيصاً دقيقاً ورعاية إنسانية متكاملة',
-        en: 'Your Heart Deserves Precision Diagnostics & Compassionate Care',
+        ar: 'ابتسامة صحية واثقة تبدأ بعناية دقيقة وبدون ألم',
+        en: 'A Healthy, Confident Smile Begins with Gentle Precision Care',
       },
       subheadline: {
-        ar: 'نجمع بين الخبرة الأكاديمية وأحدث أجهزة فحص القلب غير التداخلية لنمنحك خطة علاج واضحة وراحة بال حقيقية.',
-        en: 'Combining academic excellence with non-invasive cardiac imaging to deliver clear treatment plans and lasting peace of mind.',
+        ar: 'في عيادات الشيخ التخصصية نجمع بين أحدث أجهزة علاج الجذور والتركيبات الثابتة وتقويم الأسنان لراحة تدوم لسنوات.',
+        en: 'At El Sheikh Dental Clinics, we combine modern endodontics, fixed prosthodontics, and orthodontics for lasting comfort.',
       },
       primaryCta: {
         ar: 'احجز موعدك الآن',
         en: 'Book Appointment',
       },
       secondaryCta: {
-        ar: 'تعرف على خدماتنا',
+        ar: 'استكشف خدماتنا',
         en: 'Explore Services',
       },
     },
     {
       image: '/images/hero-2.jpg',
       eyebrow: {
-        ar: 'تكنولوجيا تشخيص متقدمة',
-        en: 'Advanced Cardiac Diagnostics',
+        ar: 'تقنية المسح الرقمي والتقويم الشفاف',
+        en: '3D Digital Scanning & Clear Aligners',
       },
       headline: {
-        ar: 'فحص شامل للقلب بالموجات الصوتية ورسم القلب الرقمي في زيارة واحدة',
-        en: 'Comprehensive Echocardiography & Digital ECG in a Single Visit',
+        ar: 'تصميم ابتسامتك رقمياً وتقويم الأسنان بدقة متناهية',
+        en: 'Digital Smile Design & Precision Orthodontic Alignment',
       },
       subheadline: {
-        ar: 'تقارير فورية دقيقة، متابعة مستمرة عبر واتساب، ومواعيد منظمة بدون انتظار طويل داخل العيادة.',
-        en: 'Immediate diagnostic reports, continuous WhatsApp follow-up, and punctual appointments with minimal waiting time.',
+        ar: 'وداعاً للطبعات التقليدية؛ شاهد نتيجة ابتسامتك قبل البدء مع حلول التقويم الشفاف والفينير التجميلي الطبيعي.',
+        en: 'Say goodbye to messy impressions—preview your smile transformation with 3D scanning, clear aligners, and natural veneers.',
       },
       primaryCta: {
-        ar: 'اختر موعد الكشف',
+        ar: 'احجز استشارة تجميل',
+        en: 'Book Smile Consult',
+      },
+      secondaryCta: {
+        ar: 'اقرأ المقالات الطبية',
+        en: 'Dental Articles',
+      },
+    },
+    {
+      image: '/images/hero-3.jpg',
+      eyebrow: {
+        ar: 'رعاية متكاملة لجميع أفراد الأسرة',
+        en: 'Complete Family Dental Care',
+      },
+      headline: {
+        ar: 'بيئة هادئة ومعقمة بالكامل لصحة أسنانك وأسنان أطفالك',
+        en: 'A Calm, Fully Sterilized Environment for You and Your Family',
+      },
+      subheadline: {
+        ar: 'مواعيد مرنة، تعقيم بمعايير عالمية، ومتابعة مستمرة لضمان الحفاظ على أسنانك الطبيعية لأطول فترة ممكنة.',
+        en: 'Flexible appointments, hospital-grade sterilization, and attentive follow-up to preserve your natural teeth.',
+      },
+      primaryCta: {
+        ar: 'احجز كشف العيادة',
         en: 'Schedule a Visit',
       },
       secondaryCta: {
-        ar: 'مقالات التوعية الطبية',
-        en: 'Medical Articles',
+        ar: 'تعرف على د. مروة',
+        en: 'Meet Dr. Marwa',
       },
     },
   ],
 
   services: [
     {
-      id: 'echo',
-      icon: 'HeartPulse',
-      title: {
-        ar: 'الموجات الصوتية للقلب (الإيكو)',
-        en: '4D Echocardiography',
-      },
-      description: {
-        ar: 'تقييم دقيق لعضلة القلب والصمامات وكفاءة الضخ بأحدث أجهزة السونار القلبي.',
-        en: 'Detailed assessment of heart muscle, valves, and pumping efficiency using modern cardiac ultrasound.',
-      },
-      duration: { ar: '٢٥ دقيقة', en: '25 mins' },
-    },
-    {
-      id: 'ecg',
-      icon: 'Activity',
-      title: {
-        ar: 'رسم القلب الرقمي والهولتر ٢٤ ساعة',
-        en: 'Digital ECG & 24h Holter',
-      },
-      description: {
-        ar: 'رصد اضطرابات نبضات القلب بدقة عالية سواء في العيادة أو أثناء ممارسة حياتك اليومية.',
-        en: 'High-precision detection of cardiac arrhythmias both in-clinic and during daily activities.',
-      },
-      duration: { ar: '٢٠ دقيقة', en: '20 mins' },
-    },
-    {
-      id: 'hypertension',
+      id: 'endo',
       icon: 'ShieldCheck',
       title: {
-        ar: 'ضبط ضغط الدم والوقاية المبكرة',
-        en: 'Hypertension & Preventive Care',
+        ar: 'علاج الجذور وحشو العصب بدون ألم',
+        en: 'Painless Root Canal & Endodontics',
       },
       description: {
-        ar: 'بروتوكولات علاجية مخصصة لضبط الضغط والكوليسترول وحماية الشرايين على المدى الطويل.',
-        en: 'Tailored protocols to control blood pressure, cholesterol, and protect arterial health long-term.',
+        ar: 'تنظيف وحشو قنوات الجذور بأحدث أجهزة الروتاري والأشعة الرقمية لإنقاذ الضرس من الخلع في جلسة مريحة.',
+        en: 'Rotary endodontics and digital radiography to save natural teeth comfortably without extraction.',
       },
-      duration: { ar: '٣٠ دقيقة', en: '30 mins' },
+      duration: { ar: '٤٥ دقيقة', en: '45 mins' },
     },
     {
-      id: 'cath',
-      icon: 'Stethoscope',
-      title: {
-        ar: 'استشارات القسطرة والدعامات',
-        en: 'Catheterization & Stent Consults',
-      },
-      description: {
-        ar: 'تقييم شامل لحالات ضيق الشرايين التاجية وتحديد التوقيت الأنسب للتدخل الآمن.',
-        en: 'Comprehensive evaluation of coronary artery narrowing and optimal timing for safe intervention.',
-      },
-      duration: { ar: '٣٥ دقيقة', en: '35 mins' },
-    },
-    {
-      id: 'preop',
-      icon: 'ClipboardCheck',
-      title: {
-        ar: 'تقييم القلب قبل العمليات الجراحية',
-        en: 'Pre-Operative Cardiac Clearance',
-      },
-      description: {
-        ar: 'فحص سريع ومعتمد لتأهيل المرضى للعمليات الجراحية بأعلى درجات الأمان الطبي.',
-        en: 'Fast, certified cardiac clearance ensuring maximum safety prior to surgical procedures.',
-      },
-      duration: { ar: '٢٠ دقيقة', en: '20 mins' },
-    },
-    {
-      id: 'followup',
+      id: 'prostho',
       icon: 'Sparkles',
       title: {
-        ar: 'المتابعة الدورية لمرضى السكري',
-        en: 'Diabetic Heart Monitoring',
+        ar: 'التركيبات الثابتة (زيركون وإيماكس)',
+        en: 'Zirconia & E-Max Fixed Crowns',
       },
       description: {
-        ar: 'برنامج وقائي متكامل لحماية القلب والأوعية الدموية لدى مرضى السكري من النوع الأول والثاني.',
-        en: 'Integrated preventive program protecting cardiovascular health in diabetic patients.',
+        ar: 'تيجان وجسور عالية الجمال والمتانة تحاكي لون وشفافية الأسنان الطبيعية بدقة فائقة.',
+        en: 'High-strength aesthetic crowns and bridges crafted to match natural tooth translucency.',
+      },
+      duration: { ar: '٤٠ دقيقة', en: '40 mins' },
+    },
+    {
+      id: 'ortho',
+      icon: 'Activity',
+      title: {
+        ar: 'تقويم الأسنان الشفاف والمعدني',
+        en: 'Clear Aligners & Orthodontics',
+      },
+      description: {
+        ar: 'علاج اعوجاج الأسنان وتصحيح الإطباق للأطفال والكبار بخطط مدروسة تمنحك تناسقاً مثالياً.',
+        en: 'Customized alignment plans for children and adults using discreet clear aligners or braces.',
       },
       duration: { ar: '٣٠ دقيقة', en: '30 mins' },
+    },
+    {
+      id: 'cosmetic',
+      icon: 'HeartPulse',
+      title: {
+        ar: 'تجميل الأسنان والفينير والابتسامة',
+        en: 'Cosmetic Dentistry & Veneers',
+      },
+      description: {
+        ar: 'عدسات الفينير التجميلية وتبييض الأسنان الطبي الآمن لإطلالة مشرقة وطبيعية بدون حساسية.',
+        en: 'Custom porcelain veneers and sensitivity-free clinical whitening for a radiant natural smile.',
+      },
+      duration: { ar: '٤٥ دقيقة', en: '45 mins' },
+    },
+    {
+      id: 'restorative',
+      icon: 'ClipboardCheck',
+      title: {
+        ar: 'الحشوات التجميلية وعلاج التسوس',
+        en: 'Aesthetic Composite Restorations',
+      },
+      description: {
+        ar: 'حشوات ليزر بلون السن الطبيعي تعالج التسوس وتحافظ على بنية الضرس القوية.',
+        en: 'Tooth-colored composite fillings that restore strength and blend seamlessly with your enamel.',
+      },
+      duration: { ar: '٣٠ دقيقة', en: '30 mins' },
+    },
+    {
+      id: 'pediatric',
+      icon: 'Stethoscope',
+      title: {
+        ar: 'أسنان الأطفال والفحص الدوري',
+        en: 'Pediatric & Preventive Dentistry',
+      },
+      description: {
+        ar: 'رعاية لطيفة ومحببة للأطفال تشمل الفلورايد الوقائي وحماية الضروس الدائمة مع بداية الدراسة.',
+        en: 'Gentle child-friendly checkups, fluoride protection, and sealants for healthy growing smiles.',
+      },
+      duration: { ar: '٢٥ دقيقة', en: '25 mins' },
     },
   ],
 
   articles: [
     {
       id: 'art-1',
-      category: { ar: 'الوقاية', en: 'Prevention' },
+      category: { ar: 'علاج الجذور', en: 'Endodontics' },
       title: {
-        ar: 'متى يكون خفقان القلب طبيعياً ومتى يستدعي زيارة الطبيب؟',
-        en: 'When Are Heart Palpitations Harmless and When Should You See a Doctor?',
+        ar: 'يا ترى إيه اللي خلّى الضرس يوصل للخلع؟ وكيف ننقذه مبكراً؟',
+        en: 'What Leads a Tooth to Extraction—and How Can We Save It Early?',
       },
       excerpt: {
-        ar: 'تعرف على الفرق بين الخفقان الناتج عن التوتر أو الكافيين، والعلامات التي تتطلب فحص رسم القلب.',
-        en: 'Learn the difference between stress-induced palpitations and warning signs requiring an ECG.',
+        ar: 'إهمال تسوس بسيط أو ألم متقطع قد يمتد للعصب؛ تعرف على خطوات إنقاذ الضرس الطبيعي بحشو العصب الدقيق.',
+        en: 'Ignoring minor decay can reach the nerve. Learn how modern root canal therapy preserves your natural tooth.',
       },
       content: {
-        ar: 'يشعر الكثيرون أحياناً بتسارع أو رفرفة في نبضات القلب، وغالباً ما يكون السبب بسيطاً مثل قلة النوم أو زيادة الكافيين أو التوتر النفسي. ومع ذلك، إذا صاحب الخفقان دوار أو ضيق في التنفس أو ألم في الصدر، أو استمر لفترات متكررة، فإن إجراء رسم قلب رقمي وفحص إيكو يصبح خطوة أساسية للاطمئنان المبكر.',
-        en: 'Many people occasionally notice a racing or fluttering heartbeat, often triggered by lack of sleep, excess caffeine, or stress. However, if palpitations are accompanied by dizziness, shortness of breath, or chest discomfort, a digital ECG and echocardiogram are essential for early reassurance.',
+        ar: 'كثير من المرضى يظنون أن اختفاء ألم الضرس بعد فترة يعني شفاءه، بينما في الحقيقة قد يكون العصب قد تضرر بصمت. الفحص المبكر بالأشعة الرقمية وعلاج الجذور بأجهزة الروتاري الحديثة يتيح لنا تنظيف القنوات بدقة وإنقاذ الضرس بتركيبة ثابتة تحميه لسنوات طويلة بدلاً من اللجوء للخلع.',
+        en: 'Many patients assume tooth pain fading away means the issue resolved, when the nerve may actually be silently affected. Early digital X-rays and rotary root canal treatment allow us to clean canals precisely and protect the tooth with a crown rather than extracting it.',
       },
       image: '/images/article-1.jpg',
       readTime: { ar: '٤ دقائق قراءة', en: '4 min read' },
-      date: { ar: '١٥ ديسمبر ٢٠٢٦', en: 'Dec 15, 2026' },
+      date: { ar: '٢٤ ديسمبر ٢٠٢٦', en: 'Dec 24, 2026' },
     },
     {
       id: 'art-2',
-      category: { ar: 'التغذية الصحية', en: 'Nutrition' },
+      category: { ar: 'تجميل الأسنان', en: 'Cosmetic Care' },
       title: {
-        ar: 'نظام البحر المتوسط الغذائي: درع حماية لشرايين القلب',
-        en: 'The Mediterranean Diet: A Natural Shield for Your Arteries',
+        ar: 'الفرق بين تركيبات الزيركون والإيماكس: أيهما يناسب أسنانك؟',
+        en: 'Zirconia vs. E-Max Crowns: Which Option Fits Your Smile Best?',
       },
       excerpt: {
-        ar: 'كيف تساعد الدهون الصحية وزيت الزيتون والأسماك في خفض الكوليسترول الضار بشكل طبيعي.',
-        en: 'How healthy fats, olive oil, and fresh fish naturally reduce LDL cholesterol levels.',
+        ar: 'دليل مبسط لاختيار الخامة الأنسب للأسنان الأمامية والخلفية من حيث المتانة واللون الطبيعي.',
+        en: 'A clear guide to choosing the right ceramic material for front aesthetics versus posterior strength.',
       },
       content: {
-        ar: 'أثبتت الدراسات الطبية الحديثة أن الالتزام بنمط التغذية المتوسطي الغني بزيت الزيتون البكر والخضروات الطازجة والأسماك يقلل من مخاطر أمراض الشرايين التاجية بنسبة تتجاوز ٣٠٪. في عيادتنا بالإسكندرية نضع خططاً غذائية واقعية تتماشى مع نمط حياتك اليومي.',
-        en: 'Clinical studies show that adhering to a Mediterranean eating pattern rich in extra virgin olive oil, fresh vegetables, and fish reduces coronary risk by over 30%. At our Alexandria clinic, we tailor practical nutrition plans to fit your daily routine.',
+        ar: 'تتميز تركيبات الإيماكس (E-Max) بشفافيتها العالية التي تحاكي مينا الأسنان الطبيعية للأسنان الأمامية، بينما يجمع الزيركون (Zirconia) بين الصلابة الفائقة والمظهر الجمالي للضروس الخلفية التي تتحمل قوة المضغ. في عيادات الشيخ نحدد الخيار الأمثل بعد فحص الإطباق بدقة.',
+        en: 'E-Max ceramics offer lifelike translucency ideal for front teeth, while Zirconia delivers exceptional strength alongside natural aesthetics for back molars. At El Sheikh Clinics, we select the ideal material after evaluating your bite.',
       },
       image: '/images/article-2.jpg',
       readTime: { ar: '٥ دقائق قراءة', en: '5 min read' },
-      date: { ar: '٨ ديسمبر ٢٠٢٦', en: 'Dec 8, 2026' },
+      date: { ar: '١٦ ديسمبر ٢٠٢٦', en: 'Dec 16, 2026' },
     },
     {
       id: 'art-3',
-      category: { ar: 'التشخيص', en: 'Diagnostics' },
+      category: { ar: 'أسنان الأطفال', en: 'Pediatric Care' },
       title: {
-        ar: 'أهمية الفحص الدوري للضغط والكوليسترول بعد سن الأربعين',
-        en: 'Why Routine Blood Pressure & Lipid Screening Matters After 40',
+        ar: 'فحص الأسنان الدوري للأطفال: خطوة بسيطة تحمي ابتسامتهم طوال العام',
+        en: 'Routine Dental Checkups for Kids: Protecting Their Smile Year-Round',
       },
       excerpt: {
-        ar: 'ارتفاع ضغط الدم غالباً ما يكون صامتاً؛ الاكتشاف المبكر يحمي القلب والكلى لسنوات طويلة.',
-        en: 'Hypertension is often silent; early detection protects both your heart and kidneys for decades.',
+        ar: 'نصائح عملية للأهل للحفاظ على الأسنان اللبنية والدائمة بدون خوف من عيادة الأسنان.',
+        en: 'Practical tips for parents to keep baby and permanent teeth cavity-free without dental anxiety.',
       },
       content: {
-        ar: 'يُطلق على ارتفاع ضغط الدم اسم القاتل الصامت لأنه نادراً ما يسبب أعراضاً واضحة في مراحله الأولى. الفحص السنوي المنتظم مع قياس دهون الدم والسكر التراكمي يمنحنا فرصة ذهبية للتدخل البسيط قبل حدوث أي مضاعفات.',
-        en: 'Hypertension is often called the silent condition because it rarely causes obvious early symptoms. Annual screening alongside lipid and HbA1c checks gives us a golden window for simple preventive care.',
+        ar: 'تبدأ العلاقة الإيجابية للطفل مع طبيب الأسنان من الزيارات الوقائية البسيطة قبل وجود أي ألم. جلسة كل ٦ أشهر لتطبيق الفلورايد وفحص نمو الفكين وتنظيف الأسنان تمنع التسوس المبكر وتجعل الطفل مطمئناً وسعيداً.',
+        en: 'A child’s positive relationship with dental care starts with painless preventive visits before any toothache occurs. Semiannual fluoride checks and gentle cleanings prevent early cavities and build lifelong confidence.',
       },
       image: '/images/article-3.jpg',
       readTime: { ar: '٣ دقائق قراءة', en: '3 min read' },
-      date: { ar: '٢ ديسمبر ٢٠٢٦', en: 'Dec 2, 2026' },
+      date: { ar: '٩ ديسمبر ٢٠٢٦', en: 'Dec 9, 2026' },
     },
   ],
 
   testimonialsRow1: [
     {
       id: 't1',
-      name: { ar: 'أ. محمود الشناوي', en: 'Mahmoud El-Shenawy' },
-      location: { ar: 'سموحة، الإسكندرية', en: 'Smouha, Alexandria' },
-      treatment: { ar: 'فحص إيكو ومتابعة ضغط', en: 'Echocardiography & BP Care' },
+      name: { ar: 'أ. نورهان حسني', en: 'Nourhan Hosny' },
+      location: { ar: 'محطة الرمل، الإسكندرية', en: 'Raml Station, Alexandria' },
+      treatment: { ar: 'حشو عصب وتركيبة زيركون', en: 'Root Canal & Zirconia Crown' },
       rating: 5,
       quote: {
-        ar: 'دكتور طارق قمة في الذوق والاحترافية، شرحلي كل تفاصيل الأشعة بهدوء وطمني جداً.',
-        en: 'Dr. Tarek is remarkably professional and kind; he explained every scan detail calmly.',
+        ar: 'دكتورة مروة إيدها خفيفة جداً، عملت حشو عصب بدون أي ألم وشرحتلي كل خطوة بهدوء.',
+        en: 'Dr. Marwa has such a gentle touch—completely painless root canal and calm explanations.',
       },
     },
     {
       id: 't2',
-      name: { ar: 'م. ناهد عبد الرحمن', en: 'Eng. Nahed Abdelrahman' },
-      location: { ar: 'رشدي، الإسكندرية', en: 'Roushdy, Alexandria' },
-      treatment: { ar: 'رسم قلب ومتابعة وقائية', en: 'Digital ECG & Prevention' },
+      name: { ar: 'م. أحمد الجندي', en: 'Eng. Ahmed El-Gendy' },
+      location: { ar: 'الأزاريطة، الإسكندرية', en: 'El-Azarita, Alexandria' },
+      treatment: { ar: 'تركيبات ثابتة', en: 'Fixed Prosthodontics' },
       rating: 5,
       quote: {
-        ar: 'أفضل عيادة قلب زرتها في إسكندرية. المواعيد منضبطة جداً والمكان مريح ونظيف.',
-        en: 'Best cardiology clinic in Alexandria. Very punctual appointments and a serene environment.',
+        ar: 'مكان نظيف جداً وتعقيم على أعلى مستوى، والتركيبة شكلها طبيعي ومريح من أول يوم.',
+        en: 'Spotless clinic with top-tier sterilization; my crown felt completely natural from day one.',
       },
     },
     {
       id: 't3',
-      name: { ar: 'أ. كريم الفقي', en: 'Karim El-Feki' },
-      location: { ar: 'جليم، الإسكندرية', en: 'Gleem, Alexandria' },
-      treatment: { ar: 'تقييم ما قبل الجراحة', en: 'Pre-Op Cardiac Clearance' },
+      name: { ar: 'أ. سارة عبد الله', en: 'Sara Abdallah' },
+      location: { ar: 'كامب شيزار، الإسكندرية', en: 'Camp Caesar, Alexandria' },
+      treatment: { ar: 'تقويم وتجميل أسنان', en: 'Orthodontics & Cosmetic' },
       rating: 5,
       quote: {
-        ar: 'احتجت تقييم قلب سريع لوالدي قبل عملية، والتقرير كان دقيق ومفصل في نفس اليوم.',
-        en: 'Needed urgent pre-op clearance for my father; the detailed report was ready the same day.',
+        ar: 'أفضل عيادة أسنان في محطة الرمل، التزام بالمواعيد ومتابعة ممتازة بعد كل جلسة.',
+        en: 'Best dental clinic in Raml Station—punctual appointments and attentive follow-up.',
       },
     },
     {
       id: 't4',
-      name: { ar: 'د. سلمى حجازي', en: 'Dr. Salma Hegazy' },
-      location: { ar: 'كفر عبده، الإسكندرية', en: 'Kafr Abdo, Alexandria' },
-      treatment: { ar: 'جهاز هولتر ٢٤ ساعة', en: '24h Holter Monitoring' },
+      name: { ar: 'د. محمد شوقي', en: 'Dr. Mohamed Shawky' },
+      location: { ar: 'الشاطبي، الإسكندرية', en: 'El-Shatby, Alexandria' },
+      treatment: { ar: 'علاج جذور وحشو تجميلي', en: 'Endodontics & Composite' },
       rating: 5,
       quote: {
-        ar: 'التزام علمي رائع وأجهزة حديثة، والأهم هو المتابعة بعد الكشف والرد على الاستفسارات.',
-        en: 'Outstanding medical standards, modern equipment, and attentive post-visit follow-up.',
+        ar: 'أمانة طبية عالية جداً، دكتورة مروة أنقذتلي ضرس كنت فاكر إنه هيحتاج خلع.',
+        en: 'Remarkable clinical integrity; Dr. Marwa saved a molar I thought had to be extracted.',
       },
     },
   ],
@@ -399,90 +422,75 @@ export const clinicConfig: ClinicConfig = {
   testimonialsRow2: [
     {
       id: 't5',
-      name: { ar: 'حاج عادل مصطفى', en: 'Adel Mostafa' },
+      name: { ar: 'مدام هبة طارق', en: 'Heba Tarek' },
       location: { ar: 'سيدي جابر، الإسكندرية', en: 'Sidi Gaber, Alexandria' },
-      treatment: { ar: 'متابعة شرايين تاجية', en: 'Coronary Follow-Up' },
+      treatment: { ar: 'أسنان أطفال وفحص دوري', en: 'Pediatric Dental Checkup' },
       rating: 5,
       quote: {
-        ar: 'بفضل الله ثم خطة العلاج مع دكتور طارق، ضغطي استقر وحالتي اتحسنت بشكل كبير.',
-        en: 'Thanks to Dr. Tarek’s treatment plan, my blood pressure stabilized and I feel much stronger.',
+        ar: 'ابني كان بيخاف جداً من دكتور الأسنان، مع دكتورة مروة بقى يدخل الكشف وهو مبسوط.',
+        en: 'My son used to fear dental visits, but with Dr. Marwa he walks in smiling.',
       },
     },
     {
       id: 't6',
-      name: { ar: 'أ. ياسمين غانم', en: 'Yasmine Ghanem' },
-      location: { ar: 'لوران، الإسكندرية', en: 'Louran, Alexandria' },
-      treatment: { ar: 'كشف وعلاج خفقان القلب', en: 'Arrhythmia Consultation' },
+      name: { ar: 'أ. مصطفى عمار', en: 'Mostafa Ammar' },
+      location: { ar: 'سموحة، الإسكندرية', en: 'Smouha, Alexandria' },
+      treatment: { ar: 'تبييض وحشو تجميلي', en: 'Whitening & Aesthetic Filling' },
       rating: 5,
       quote: {
-        ar: 'العيادة منظمة جداً والحجز أونلاين سهل عليا كتير بدون أي تضييع وقت.',
-        en: 'Super organized clinic and effortless online booking without any wasted time.',
+        ar: 'النتيجة طبيعية جداً بدون حساسية، والموقع سهل الوصول إليه في شارع سعد زغلول.',
+        en: 'Very natural whitening result with zero sensitivity, and a convenient Raml Station location.',
       },
     },
     {
       id: 't7',
-      name: { ar: 'أ. شريف البرنس', en: 'Sherif El-Prince' },
-      location: { ar: 'الشاطبي، الإسكندرية', en: 'El-Shatby, Alexandria' },
-      treatment: { ar: 'متابعة كوليسترول', en: 'Cholesterol Management' },
+      name: { ar: 'أ. يارا نبيل', en: 'Yara Nabil' },
+      location: { ar: 'الإبراهيمية، الإسكندرية', en: 'Ibrahimia, Alexandria' },
+      treatment: { ar: 'تقويم شفاف', en: 'Clear Aligners' },
       rating: 5,
       quote: {
-        ar: 'بيسمع للمريض باهتمام ومش بيستعجل الكشف، تحس إنك في أيد أمينة فعلاً.',
-        en: 'He truly listens without rushing the consultation. You feel in genuinely safe hands.',
+        ar: 'خطة التقويم واضحة والأسعار مناسبة جداً مقارنة بالمستوى الراقي للعيادة.',
+        en: 'Clear treatment plan and fair pricing compared to the clinic’s premium standard.',
       },
     },
     {
       id: 't8',
-      name: { ar: 'م. هاني زكي', en: 'Eng. Hany Zaki' },
-      location: { ar: 'سبورتنج، الإسكندرية', en: 'Sporting, Alexandria' },
-      treatment: { ar: 'فحص شامل للقلب', en: 'Comprehensive Heart Check' },
+      name: { ar: 'أ. طارق زين', en: 'Tarek Zein' },
+      location: { ar: 'بحري، الإسكندرية', en: 'Bahary, Alexandria' },
+      treatment: { ar: 'تركيبات إيماكس', en: 'E-Max Restorations' },
       rating: 5,
       quote: {
-        ar: 'تجربة ممتازة من أول الاستقبال لحد الخروج، ربنا يبارك في علمه ووقته.',
-        en: 'An excellent experience from reception to checkout. Truly grateful for his care.',
+        ar: 'دقة متناهية في الشغل وذوق راقي في التعامل، أنصح بها لكل أهالي الإسكندرية.',
+        en: 'Exceptional precision and warm hospitality. Highly recommended across Alexandria.',
       },
     },
   ],
 
   branches: [
     {
-      id: 'smouha',
-      name: { ar: 'فرع سموحة الرئيسي', en: 'Smouha Main Clinic' },
+      id: 'raml-station',
+      name: { ar: 'عيادات الشيخ — محطة الرمل', en: 'El Sheikh Clinics — Raml Station' },
       address: {
-        ar: '٤٢ شارع فوزي معاذ، برج الصفوة الطبي، الدور الرابع، سموحة',
-        en: '42 Fawzy Moaz St, El-Safwa Medical Tower, 4th Floor, Smouha',
+        ar: '٤٤ شارع سعد زغلول، أعلى البن البرازيلي، محطة الرمل، الإسكندرية',
+        en: '44 Saad Zaghloul St., Above Brazilian Coffee, Raml Station, Alexandria 21519',
       },
-      phone: '+20 122 456 7890',
+      phone: '01554147995 / 034868042',
       hours: {
-        ar: 'السبت – الأربعاء: ٢:٠٠ ظهراً – ٩:٠٠ مساءً',
-        en: 'Sat – Wed: 2:00 PM – 9:00 PM',
+        ar: 'السبت: ٤:٠٠ – ٧:٠٠ م | الأحد والثلاثاء: ١٠:٠٠ ص – ١:٠٠ م',
+        en: 'Sat: 4:00 – 7:00 PM | Sun & Tue: 10:00 AM – 1:00 PM',
       },
-      mapUrl: 'https://maps.google.com/?q=Smouha,Alexandria,Egypt',
-    },
-    {
-      id: 'roushdy',
-      name: { ar: 'فرع رشدي التخصصي', en: 'Roushdy Specialist Branch' },
-      address: {
-        ar: '١٨٥ طريق الحرية (أبو قير)، أمام محطة ترام رشدي، الدور الثالث',
-        en: '185 El-Horreya Rd, Facing Roushdy Tram Station, 3rd Floor',
-      },
-      phone: '+20 122 456 7891',
-      hours: {
-        ar: 'الأحد – الخميس: ٤:٠٠ عصراً – ١٠:٠٠ مساءً',
-        en: 'Sun – Thu: 4:00 PM – 10:00 PM',
-      },
-      mapUrl: 'https://maps.google.com/?q=Roushdy,Alexandria,Egypt',
+      mapUrl: 'https://maps.google.com/?q=44+Saad+Zaghloul+St,Raml+Station,Alexandria,Egypt',
     },
   ],
 
   availableSlots: [
-    '02:30 PM',
-    '03:15 PM',
+    '10:00 AM',
+    '10:45 AM',
+    '11:30 AM',
+    '12:15 PM',
     '04:00 PM',
     '04:45 PM',
     '05:30 PM',
     '06:15 PM',
-    '07:00 PM',
-    '07:45 PM',
-    '08:30 PM',
   ],
 }
