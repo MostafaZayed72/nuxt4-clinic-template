@@ -41,21 +41,18 @@ onUnmounted(() => {
     ]"
   >
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
-      <!-- Brand / Logo -->
-      <a href="#hero" class="flex items-center gap-3 group">
+      <!-- Brand / Logo Only -->
+      <a
+        href="#hero"
+        :aria-label="t(clinicConfig.clinicName)"
+        :title="t(clinicConfig.clinicName)"
+        class="flex items-center group shrink-0"
+      >
         <ClinicLogo
           :specialty="clinicConfig.specialty"
           :logo-url="clinicConfig.logoUrl"
           :clinic-name="t(clinicConfig.clinicName)"
         />
-        <div class="leading-tight">
-          <span class="block font-bold text-base sm:text-lg text-slate-900 dark:text-white group-hover:text-[#0F6B6E] dark:group-hover:text-[#2DD4BF] transition-colors">
-            {{ t(clinicConfig.clinicName) }}
-          </span>
-          <span class="block text-xs text-slate-500 dark:text-slate-400">
-            {{ t(clinicConfig.doctor.name) }}
-          </span>
-        </div>
       </a>
 
       <!-- Desktop Nav -->
@@ -71,11 +68,11 @@ onUnmounted(() => {
       </nav>
 
       <!-- Actions: Lang, Theme, CTA -->
-      <div class="flex items-center gap-2 sm:gap-2.5">
+      <div class="flex items-center gap-1.5 sm:gap-2.5">
         <button
           type="button"
           @click="toggleLocale"
-          class="inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-[#0F6B6E] dark:hover:border-[#2DD4BF] transition-colors cursor-pointer"
+          class="inline-flex items-center gap-1.5 rounded-xl px-2.5 sm:px-3 py-2 text-xs sm:text-sm font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-[#0F6B6E] dark:hover:border-[#2DD4BF] transition-colors cursor-pointer"
         >
           <Globe class="w-4 h-4 text-[#0F6B6E] dark:text-[#2DD4BF]" />
           <span>{{ t(ui.header.switchLang) }}</span>
@@ -93,7 +90,7 @@ onUnmounted(() => {
 
         <a
           href="#booking"
-          class="hidden sm:inline-flex items-center gap-2 rounded-xl bg-[#0F6B6E] hover:bg-[#0c5659] dark:bg-[#14B8A6] dark:hover:bg-[#0D9488] text-white dark:text-slate-950 font-semibold text-sm px-4 py-2.5 shadow-md shadow-[#0F6B6E]/20 transition-all hover:-translate-y-0.5 whitespace-nowrap"
+          class="inline-flex items-center gap-1.5 sm:gap-2 rounded-xl bg-[#0F6B6E] hover:bg-[#0c5659] dark:bg-[#14B8A6] dark:hover:bg-[#0D9488] text-white dark:text-slate-950 font-semibold text-xs sm:text-sm px-3 sm:px-4 py-2 sm:py-2.5 shadow-md shadow-[#0F6B6E]/20 transition-all hover:-translate-y-0.5 whitespace-nowrap"
         >
           <CalendarCheck class="w-4 h-4" />
           <span>{{ t(ui.header.bookCta) }}</span>

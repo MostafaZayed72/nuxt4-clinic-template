@@ -12,7 +12,7 @@ const uiDictionary = {
     contact: { ar: 'التواصل والحجز', en: 'Booking & Contact' },
   },
   header: {
-    bookCta: { ar: 'احجز موعدك', en: 'Book Appointment' },
+    bookCta: { ar: 'احجز الآن', en: 'Book Now' },
     switchLang: { ar: 'EN', en: 'عربي' },
     toggleTheme: { ar: 'تبديل المظهر', en: 'Toggle theme' },
   },
