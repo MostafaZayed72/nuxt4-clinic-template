@@ -20,11 +20,13 @@ const dashOffset = computed(() => {
 })
 
 const whatsappHref = computed(() => {
+  const number = props.whatsappNumber || clinic.value.contact.whatsapp
   const text =
-    locale.value === 'ar'
+    props.whatsappMessage ||
+    (locale.value === 'ar'
       ? `مرحباً، أود الاستفسار وحجز موعد في ${clinic.value.clinicName.ar}`
-      : `Hello, I would like to inquire and book an appointment at ${clinic.value.clinicName.en}`
-  return `https://wa.me/${clinic.value.contact.whatsapp}?text=${encodeURIComponent(text)}`
+      : `Hello, I would like to inquire and book an appointment at ${clinic.value.clinicName.en}`)
+  return `https://wa.me/${number}?text=${encodeURIComponent(text)}`
 })
 
 const handleScroll = () => {
