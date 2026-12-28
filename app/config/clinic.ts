@@ -11,6 +11,7 @@ export type MedicalSpecialty =
   | 'pediatrics'
   | 'ophthalmology'
   | 'gynecology'
+  | 'nutrition'
   | 'general'
 
 export interface HeroSlide {

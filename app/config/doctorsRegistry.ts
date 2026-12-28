@@ -1,5 +1,11 @@
 import type { ClinicConfig } from './clinic'
 import { clinicConfig as drMarwaConfig } from './clinic'
+import {
+  drHendConfig,
+  drKhaledConfig,
+  hassanKhalifaConfig,
+  oralignConfig,
+} from './extraClinics'
 
 export interface DoctorDirectoryEntry {
   slug: string
@@ -724,10 +730,38 @@ const drShoalaConfig: ClinicConfig = {
  */
 export const doctorsRegistry: DoctorDirectoryEntry[] = [
   {
+    slug: 'dr-hend-hussien',
+    logoVariant: 'default',
+    cardImage: '/images/clinics/hend-logo.jpg',
+    featuredTag: { ar: 'الأحدث • الإسكندرية', en: 'Latest • Alexandria' },
+    config: drHendConfig,
+  },
+  {
+    slug: 'dr-khaled-elshakankiry',
+    logoVariant: 'default',
+    cardImage: '/images/clinics/khaled-logo.jpg',
+    featuredTag: { ar: 'الأحدث • سموحة و٧ فروع', en: 'Latest • Smouha & 7 Branches' },
+    config: drKhaledConfig,
+  },
+  {
+    slug: 'hassan-khalifa-clinics',
+    logoVariant: 'default',
+    cardImage: '/images/clinics/hassan-logo.png',
+    featuredTag: { ar: 'الأحدث • ٣ فروع', en: 'Latest • 3 Branches' },
+    config: hassanKhalifaConfig,
+  },
+  {
+    slug: 'oralign-clinics',
+    logoVariant: 'default',
+    cardImage: '/images/clinics/oralign-logo.png',
+    featuredTag: { ar: 'الأحدث • تقويم شفاف', en: 'Latest • Clear Aligners' },
+    config: oralignConfig,
+  },
+  {
     slug: 'dr-mohamed-shoala',
     logoVariant: 'default',
     cardImage: '/images/dr-shoala-logo.png',
-    featuredTag: { ar: 'الأحدث • الأزاريطة', en: 'Latest • El-Azarita' },
+    featuredTag: { ar: 'الأزاريطة', en: 'El-Azarita' },
     config: drShoalaConfig,
   },
   {

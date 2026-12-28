@@ -27,6 +27,12 @@ watch(
 
 const selectedService = ref('')
 const requestUrl = useRequestURL()
+const ogImageBySlug: Record<string, string> = {
+  'dr-hend-hussien': '/images/og/hend.jpg',
+  'dr-khaled-elshakankiry': '/images/og/khaled.jpg',
+  'hassan-khalifa-clinics': '/images/og/hassan.jpg',
+  'oralign-clinics': '/images/og/oralign.jpg',
+}
 const ogImageBySpecialty: Record<string, string> = {
   dentistry: '/images/og/dentistry.jpg',
   cardiology: '/images/og/cardiology.jpg',
@@ -34,7 +40,10 @@ const ogImageBySpecialty: Record<string, string> = {
   gynecology: '/images/og/gynecology.jpg',
 }
 const ogImageUrl = computed(() => {
-  const path = ogImageBySpecialty[clinic.value.specialty] || '/images/og/home.jpg'
+  const path =
+    ogImageBySlug[slug.value] ||
+    ogImageBySpecialty[clinic.value.specialty] ||
+    '/images/og/home.jpg'
   return `${requestUrl.origin}${path}`
 })
 const pageTitle = computed(() => `${t(clinic.value.clinicName)} | ${t(clinic.value.doctor.name)}`)

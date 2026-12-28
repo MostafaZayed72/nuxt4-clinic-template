@@ -33,6 +33,7 @@ const specialties = computed(() => {
     orthopedics: { ar: 'العظام', en: 'Orthopedics' },
     ophthalmology: { ar: 'العيون', en: 'Ophthalmology' },
     gynecology: { ar: 'النساء والتوليد', en: 'Gynecology' },
+    nutrition: { ar: 'التغذية العلاجية', en: 'Clinical Nutrition' },
     general: { ar: 'طب عام', en: 'General' },
   }
   return ['all', ...unique].map((key) => ({
