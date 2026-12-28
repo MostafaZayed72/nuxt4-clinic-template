@@ -1,5 +1,10 @@
 <script setup lang="ts">
-import { ArrowUp, MessageCircle } from '@lucide/vue'
+import { ArrowUp } from '@lucide/vue'
+
+const props = defineProps<{
+  whatsappNumber?: string
+  whatsappMessage?: string
+}>()
 
 const { clinic } = useActiveClinic()
 const { t, ui, locale } = useSiteLocale()
