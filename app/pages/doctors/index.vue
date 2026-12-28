@@ -20,7 +20,7 @@ const { isDark, toggleTheme } = useSiteTheme()
 const searchQuery = ref('')
 const selectedSpecialty = ref<'all' | MedicalSpecialty>('all')
 const currentPage = ref(1)
-const perPage = 3
+const perPage = 6
 
 const specialties = computed(() => {
   const unique = Array.from(new Set(doctorsRegistry.map((d) => d.config.specialty)))
