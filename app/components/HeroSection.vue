@@ -129,7 +129,7 @@ const onSlideChange = (swiper: any) => {
       >
         <span>0{{ activeIndex + 1 }}</span>
         <span class="text-white/40">/</span>
-        <span class="text-white/60">0{{ clinicConfig.heroSlides.length }}</span>
+        <span class="text-white/60">0{{ clinic.heroSlides.length }}</span>
       </div>
     </Swiper>
   </section>

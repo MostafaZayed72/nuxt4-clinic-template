@@ -165,7 +165,7 @@ useSeoMeta({
               v-model="searchQuery"
               type="text"
               :placeholder="locale === 'ar' ? 'ابحث باسم الدكتور أو التخصص أو المنطقة...' : 'Search doctor, specialty, area...'"
-              class="w-full rounded-xl bg-white dark:bg-[#131C26] border border-slate-200 dark:border-slate-700 ps-10 pe-4 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#0F6B6E]"
+              class="w-full rounded-xl bg-white dark:bg-[#131C26] border border-slate-200 dark:border-slate-700 ps-11 pe-4 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#0F6B6E]"
             >
           </div>
         </div>
