@@ -81,15 +81,34 @@ const goToPage = (page: number) => {
   window.scrollTo({ top: 0, behavior: 'smooth' })
 }
 
+const requestUrl = useRequestURL()
+const ogImageUrl = computed(() => `${requestUrl.origin}/images/hero-3.jpg`)
+const pageTitle = computed(() =>
+  locale.value === 'ar'
+    ? 'دليل مواقع الأطباء والعيادات | الإسكندرية'
+    : 'All Doctor Clinic Websites | Alexandria',
+)
+const pageDesc = computed(() =>
+  locale.value === 'ar'
+    ? 'تصفح جميع نماذج مواقع الأطباء والعيادات الطبية في الإسكندرية حسب التخصص.'
+    : 'Browse all live doctor and medical clinic website showcases in Alexandria.',
+)
+
 useSeoMeta({
-  title: () =>
-    locale.value === 'ar'
-      ? 'دليل مواقع الأطباء والعيادات | الإسكندرية'
-      : 'All Doctor Clinic Websites | Alexandria',
-  description: () =>
-    locale.value === 'ar'
-      ? 'تصفح جميع نماذج مواقع الأطباء والعيادات الطبية في الإسكندرية حسب التخصص.'
-      : 'Browse all live doctor and medical clinic website showcases in Alexandria.',
+  title: () => pageTitle.value,
+  description: () => pageDesc.value,
+  ogTitle: () => pageTitle.value,
+  ogDescription: () => pageDesc.value,
+  ogType: 'website',
+  ogUrl: () => requestUrl.href,
+  ogImage: () => ogImageUrl.value,
+  ogImageWidth: 1200,
+  ogImageHeight: 675,
+  ogImageAlt: () => pageTitle.value,
+  twitterCard: 'summary_large_image',
+  twitterTitle: () => pageTitle.value,
+  twitterDescription: () => pageDesc.value,
+  twitterImage: () => ogImageUrl.value,
 })
 </script>
 

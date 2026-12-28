@@ -26,10 +26,29 @@ watch(
 )
 
 const selectedService = ref('')
+const requestUrl = useRequestURL()
+const ogImageUrl = computed(() => {
+  const path = clinic.value.heroSlides[0]?.image || clinic.value.doctor.photoUrl
+  return path.startsWith('http') ? path : `${requestUrl.origin}${path}`
+})
+const pageTitle = computed(() => `${t(clinic.value.clinicName)} | ${t(clinic.value.doctor.name)}`)
+const pageDesc = computed(() => t(clinic.value.tagline))
 
 useSeoMeta({
-  title: () => `${t(clinic.value.clinicName)} | ${t(clinic.value.doctor.name)}`,
-  description: () => t(clinic.value.tagline),
+  title: () => pageTitle.value,
+  description: () => pageDesc.value,
+  ogTitle: () => pageTitle.value,
+  ogDescription: () => pageDesc.value,
+  ogType: 'website',
+  ogUrl: () => requestUrl.href,
+  ogImage: () => ogImageUrl.value,
+  ogImageWidth: 1200,
+  ogImageHeight: 675,
+  ogImageAlt: () => pageTitle.value,
+  twitterCard: 'summary_large_image',
+  twitterTitle: () => pageTitle.value,
+  twitterDescription: () => pageDesc.value,
+  twitterImage: () => ogImageUrl.value,
 })
 </script>
 

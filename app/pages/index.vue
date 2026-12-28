@@ -152,9 +152,24 @@ const sendLeadWhatsapp = () => {
   window.open(`https://wa.me/201000000000?text=${encodeURIComponent(msg)}`, '_blank')
 }
 
+const requestUrl = useRequestURL()
+const ogImageUrl = computed(() => `${requestUrl.origin}/images/hero-1.jpg`)
+
 useSeoMeta({
   title: () => t(copy.seoTitle),
   description: () => t(copy.seoDesc),
+  ogTitle: () => t(copy.seoTitle),
+  ogDescription: () => t(copy.seoDesc),
+  ogType: 'website',
+  ogUrl: () => requestUrl.href,
+  ogImage: () => ogImageUrl.value,
+  ogImageWidth: 1200,
+  ogImageHeight: 675,
+  ogImageAlt: () => t(copy.seoTitle),
+  twitterCard: 'summary_large_image',
+  twitterTitle: () => t(copy.seoTitle),
+  twitterDescription: () => t(copy.seoDesc),
+  twitterImage: () => ogImageUrl.value,
 })
 </script>
 
