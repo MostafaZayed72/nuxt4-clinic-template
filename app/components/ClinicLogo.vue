@@ -1,12 +1,15 @@
 <script setup lang="ts">
 import type { MedicalSpecialty } from '~/config/clinic'
 
-defineProps<{
+const props = defineProps<{
   specialty: MedicalSpecialty
   logoUrl?: string
   clinicName: string
   variant?: 'default' | 'angel' | 'dental-smile'
+  size?: 'md' | 'xl'
 }>()
+
+const isXl = computed(() => props.size === 'xl')
 </script>
 
 <template>
@@ -15,12 +18,18 @@ defineProps<{
       v-if="logoUrl"
       :src="logoUrl"
       :alt="clinicName"
-      class="h-10 w-10 rounded-xl object-contain bg-white p-1 shadow-sm border border-slate-200/70 dark:border-slate-700"
+      :class="[
+        'rounded-xl object-contain bg-white shadow-sm border border-slate-200/70 dark:border-slate-700',
+        isXl ? 'h-24 w-24 p-2 rounded-2xl' : 'h-10 w-10 p-1',
+      ]"
     >
     <!-- Auto-generated Specialty SVG Logo -->
     <div
       v-else
-      class="h-11 w-11 rounded-xl bg-gradient-to-br from-[#0F6B6E] to-[#14888C] dark:from-[#14B8A6] dark:to-[#0F6B6E] flex items-center justify-center text-white shadow-md shadow-[#0F6B6E]/20"
+      :class="[
+        'bg-gradient-to-br from-[#0F6B6E] to-[#14888C] dark:from-[#14B8A6] dark:to-[#0F6B6E] flex items-center justify-center text-white shadow-md shadow-[#0F6B6E]/20',
+        isXl ? 'h-24 w-24 rounded-3xl shadow-xl scale-125' : 'h-11 w-11 rounded-xl',
+      ]"
       aria-hidden="true"
     >
       <!-- Cardiology -->
