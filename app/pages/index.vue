@@ -364,11 +364,19 @@ useSeoMeta({
               class="group rounded-3xl overflow-hidden bg-[#FAF9F6] dark:bg-[#131C26] border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between"
             >
               <div>
-                <div class="relative aspect-[16/10] overflow-hidden bg-slate-200 dark:bg-slate-800">
+                <div
+                  :class="[
+                    'relative aspect-[16/10] overflow-hidden',
+                    entry.cardImage ? 'bg-white' : 'bg-slate-200 dark:bg-slate-800',
+                  ]"
+                >
                   <img
-                    :src="entry.config.heroSlides[0]?.image || '/images/hero-1.jpg'"
+                    :src="entry.cardImage || entry.config.heroSlides[0]?.image || '/images/hero-1.jpg'"
                     :alt="t(entry.config.clinicName)"
-                    class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    :class="[
+                      'h-full w-full group-hover:scale-105 transition-transform duration-500',
+                      entry.cardImage ? 'object-contain p-6' : 'object-cover',
+                    ]"
                   >
                   <span class="absolute top-3 start-3 rounded-lg bg-white/95 dark:bg-slate-900/95 px-3 py-1 text-xs font-semibold text-[#0F6B6E] dark:text-[#2DD4BF] shadow-sm">
                     {{ t(entry.featuredTag) }}

@@ -4,6 +4,7 @@ import { clinicConfig as drMarwaConfig } from './clinic'
 export interface DoctorDirectoryEntry {
   slug: string
   logoVariant?: 'default' | 'angel' | 'dental-smile'
+  cardImage?: string
   featuredTag: { ar: string; en: string }
   config: ClinicConfig
 }
@@ -373,7 +374,7 @@ const drShoalaConfig: ClinicConfig = {
     ar: 'رعاية طبية متكاملة في أمراض النساء والتوليد وعلاج تأخر الإنجاب للزوجين بالأزاريطة، الإسكندرية',
     en: 'Comprehensive Obstetrics, Gynecology & Fertility Care in El-Azarita, Alexandria',
   },
-  logoUrl: '',
+  logoUrl: '/images/dr-shoala-logo.png',
   doctor: {
     name: {
       ar: 'د. محمد سعيد شعلة',
@@ -725,6 +726,7 @@ export const doctorsRegistry: DoctorDirectoryEntry[] = [
   {
     slug: 'dr-mohamed-shoala',
     logoVariant: 'default',
+    cardImage: '/images/dr-shoala-logo.png',
     featuredTag: { ar: 'الأحدث • الأزاريطة', en: 'Latest • El-Azarita' },
     config: drShoalaConfig,
   },
