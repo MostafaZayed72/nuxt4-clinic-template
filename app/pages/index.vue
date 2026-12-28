@@ -149,7 +149,11 @@ const sendLeadWhatsapp = () => {
     locale.value === 'ar'
       ? `مرحباً، أرغب في إنشاء موقع إلكتروني لعيادتي:\n- الاسم: ${lead.doctorName}\n- التخصص: ${lead.specialty}\n- الهاتف: ${lead.phone}`
       : `Hello, I would like a custom website for my clinic:\n- Name: ${lead.doctorName}\n- Specialty: ${lead.specialty}\n- Phone: ${lead.phone}`
-  window.open(`https://wa.me/201099658770?text=${encodeURIComponent(msg)}`, '_blank')
+  const url = `https://wa.me/201099658770?text=${encodeURIComponent(msg)}`
+  const win = window.open(url, '_blank', 'noopener,noreferrer')
+  if (!win) {
+    window.location.href = url
+  }
 }
 
 const requestUrl = useRequestURL()
@@ -442,37 +446,48 @@ useSeoMeta({
               </p>
             </div>
 
-            <form @submit.prevent="sendLeadWhatsapp" class="grid sm:grid-cols-3 gap-4">
-              <input
-                v-model="lead.doctorName"
-                type="text"
-                required
-                :placeholder="t(copy.formName)"
-                class="rounded-xl bg-[#FAF9F6] dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-4 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#0F6B6E]"
-              >
-              <input
-                v-model="lead.specialty"
-                type="text"
-                required
-                :placeholder="t(copy.formSpecialty)"
-                class="rounded-xl bg-[#FAF9F6] dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-4 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#0F6B6E]"
-              >
-              <input
-                v-model="lead.phone"
-                type="tel"
-                required
-                dir="ltr"
-                :placeholder="t(copy.formPhone)"
-                class="rounded-xl bg-[#FAF9F6] dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-4 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#0F6B6E]"
-              >
-              <div class="sm:col-span-3 flex justify-center pt-2">
+            <form @submit.prevent="sendLeadWhatsapp" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div class="min-w-0">
+                <input
+                  v-model="lead.doctorName"
+                  type="text"
+                  required
+                  :placeholder="t(copy.formName)"
+                  class="w-full min-w-0 rounded-xl bg-[#FAF9F6] dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-4 py-3.5 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#0F6B6E]"
+                >
+              </div>
+              <div class="min-w-0">
+                <input
+                  v-model="lead.specialty"
+                  type="text"
+                  required
+                  :placeholder="t(copy.formSpecialty)"
+                  class="w-full min-w-0 rounded-xl bg-[#FAF9F6] dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-4 py-3.5 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#0F6B6E]"
+                >
+              </div>
+              <div class="min-w-0">
+                <input
+                  v-model="lead.phone"
+                  type="tel"
+                  required
+                  dir="auto"
+                  :placeholder="t(copy.formPhone)"
+                  :class="[
+                    'w-full min-w-0 rounded-xl bg-[#FAF9F6] dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-4 py-3.5 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#0F6B6E]',
+                    isRtl ? 'text-right' : 'text-left',
+                  ]"
+                >
+              </div>
+              <div class="md:col-span-3 flex justify-center pt-2">
                 <button
                   type="submit"
-                  class="inline-flex items-center gap-2 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold px-8 py-3.5 shadow-md transition-all cursor-pointer"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold px-8 py-3.5 shadow-md transition-all cursor-pointer"
                 >
-                  <MessageCircle class="w-5 h-5" />
+                  <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.641-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.641.906 2.219.984 2.375.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.797-.938 1.016-1.25.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z" />
+                  </svg>
                   <span>{{ t(copy.formSubmit) }}</span>
-                  <Send class="w-4 h-4" />
+                  <Send class="w-4 h-4 shrink-0" />
                 </button>
               </div>
             </form>
