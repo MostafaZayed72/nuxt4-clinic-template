@@ -164,11 +164,7 @@ useSeoMeta({
     <header class="sticky top-0 z-50 w-full bg-white/90 dark:bg-[#0B1118]/90 backdrop-blur-lg border-b border-slate-200/70 dark:border-slate-800/80 py-3">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
         <NuxtLink to="/" aria-label="MedicaWeb Alexandria" class="flex items-center shrink-0">
-          <div class="h-11 w-11 rounded-xl bg-gradient-to-br from-[#0F6B6E] to-[#14888C] dark:from-[#14B8A6] dark:to-[#0F6B6E] flex items-center justify-center text-white shadow-md">
-            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3Z" />
-            </svg>
-          </div>
+          <AgencyLogo />
         </NuxtLink>
 
         <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
