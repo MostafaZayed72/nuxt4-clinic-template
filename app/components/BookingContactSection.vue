@@ -495,7 +495,7 @@ const submitContact = () => {
           </h3>
 
           <div
-            v-for="branch in clinicConfig.branches"
+            v-for="branch in clinic.branches"
             :key="branch.id"
             class="rounded-2xl bg-[#FAF9F6] dark:bg-[#131C26] p-6 border border-slate-200/80 dark:border-slate-800 space-y-3"
           >
