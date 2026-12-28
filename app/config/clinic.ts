@@ -111,7 +111,7 @@ export const clinicConfig: ClinicConfig = {
     ar: 'ابتسامة صحية ومستقبل مشرق بأحدث تقنيات تجميل وتقويم الأسنان في قلب الإسكندرية',
     en: 'Healthy Smiles, Bright Futures — Cosmetic & Orthodontic Dentistry in Alexandria',
   },
-  logoUrl: '', // Uses bespoke El Sheikh Dental SVG emblem
+  logoUrl: '/images/clinics/elsheikh-logo.svg',
 
   doctor: {
     name: {

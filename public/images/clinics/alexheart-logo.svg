@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" fill="none">
+  <defs>
+    <linearGradient id="heartGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F6B6E" />
+      <stop offset="100%" stop-color="#0B4F52" />
+    </linearGradient>
+    <linearGradient id="pulseRed" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DC2626" />
+      <stop offset="100%" stop-color="#C89B54" />
+    </linearGradient>
+  </defs>
+  <!-- Emblem Left -->
+  <g transform="translate(32, 44)">
+    <rect x="4" y="4" width="124" height="124" rx="30" fill="#F4FAFA" stroke="#0F6B6E" stroke-width="3" />
+    <path d="M98 76c7.5-7.3 15-16 15-27.5A27.5 27.5 0 0 0 85.5 21c-8.8 0-15 2.5-22.5 10-7.5-7.5-13.7-10-22.5-10A27.5 27.5 0 0 0 13 48.5C13 60 20.5 68.7 28 76l35 35 35-35Z" transform="translate(3, 6)" fill="url(#heartGrad)" />
+    <path d="M24 68h18l8-18 11 34 9-16h24" stroke="#FDE68A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <!-- Typography Right -->
+  <text x="176" y="96" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" fill="#0F172A" letter-spacing="1.5">ALEX<tspan fill="#0F6B6E">HEART</tspan></text>
+  <line x1="176" y1="112" x2="390" y2="112" stroke="url(#pulseRed)" stroke-width="3" stroke-linecap="round" />
+  <text x="176" y="138" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0F6B6E" letter-spacing="3.5">CARDIOLOGY CLINIC</text>
+  <text x="176" y="166" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#475569">عيادات ألكس هارت • د. طارق المنصوري</text>
+</svg>

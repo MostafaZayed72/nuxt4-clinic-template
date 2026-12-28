@@ -20,7 +20,7 @@ const isXl = computed(() => props.size === 'xl')
       :alt="clinicName"
       :class="[
         'rounded-xl object-contain bg-white shadow-sm border border-slate-200/70 dark:border-slate-700',
-        isXl ? 'h-24 w-24 p-2 rounded-2xl' : 'h-10 w-10 p-1',
+        isXl ? 'h-24 w-auto max-w-[220px] px-3 py-2 rounded-2xl' : 'h-10 w-auto max-w-[130px] px-2 py-1',
       ]"
     >
     <!-- Auto-generated Specialty SVG Logo -->

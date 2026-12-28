@@ -25,7 +25,7 @@ const angelDentalConfig: ClinicConfig = {
     ar: 'رعاية متكاملة لأسنانك وخطة علاج دقيقة بأحدث تقنيات الزراعة والتجميل في محرم بك',
     en: 'Comprehensive Dental Care & Tailored Treatment Plans in Moharram Bek, Alexandria',
   },
-  logoUrl: '',
+  logoUrl: '/images/clinics/angel-logo.svg',
   doctor: {
     name: {
       ar: 'فريق أطباء Angel Dental Clinic',
@@ -146,7 +146,7 @@ const alexHeartConfig: ClinicConfig = {
     ar: 'رعاية قلبية دقيقة بمعايير عالمية في سموحة ورشدي بالإسكندرية',
     en: 'Precision Cardiovascular Care in Smouha & Roushdy, Alexandria',
   },
-  logoUrl: '',
+  logoUrl: '/images/clinics/alexheart-logo.svg',
   doctor: {
     name: { ar: 'د. طارق المنصوري', en: 'Dr. Tarek El-Mansoury' },
     title: {
@@ -287,7 +287,7 @@ const alexCarePediatricsConfig: ClinicConfig = {
     ar: 'متابعة نمو طفلك وتغذيته وصحته في بيئة هادئة وآمنة بجليم بالإسكندرية',
     en: 'Compassionate Pediatric & Newborn Care in Gleem, Alexandria',
   },
-  logoUrl: '',
+  logoUrl: '/images/clinics/alexcare-logo.svg',
   doctor: {
     name: { ar: 'د. كريم عبد السلام', en: 'Dr. Karim Abdel-Salam' },
     title: { ar: 'استشاري طب الأطفال وحديثي الولادة', en: 'Consultant of Pediatrics & Neonatology' },

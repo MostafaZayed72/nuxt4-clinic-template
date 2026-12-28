@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" fill="none">
+  <defs>
+    <linearGradient id="pedsTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F6B6E" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+    <linearGradient id="pedsGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAB308" />
+      <stop offset="100%" stop-color="#C89B54" />
+    </linearGradient>
+  </defs>
+  <!-- Emblem Left -->
+  <g transform="translate(34, 44)">
+    <circle cx="64" cy="66" r="58" fill="#F2FBF9" stroke="url(#pedsTeal)" stroke-width="3.5" />
+    <!-- Protective Crescent / Caring Arc -->
+    <path d="M26 76c8 22 28 32 48 26 16-5 28-18 30-35" stroke="url(#pedsTeal)" stroke-width="6" stroke-linecap="round" />
+    <!-- Child / Growth Star -->
+    <circle cx="64" cy="46" r="13" fill="url(#pedsGold)" />
+    <path d="M40 82c0-13 11-22 24-22s24 9 24 22" stroke="url(#pedsTeal)" stroke-width="6" stroke-linecap="round" />
+    <!-- Sparkle -->
+    <path d="M96 24v12M90 30h12" stroke="url(#pedsGold)" stroke-width="3.5" stroke-linecap="round" />
+  </g>
+  <!-- Typography Right -->
+  <text x="176" y="96" font-family="system-ui, -apple-system, sans-serif" font-size="35" font-weight="800" fill="#0F172A" letter-spacing="1.5">ALEX<tspan fill="#0F6B6E">CARE</tspan></text>
+  <line x1="176" y1="112" x2="388" y2="112" stroke="url(#pedsGold)" stroke-width="3" stroke-linecap="round" />
+  <text x="176" y="138" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0F6B6E" letter-spacing="3.5">PEDIATRICS CLINIC</text>
+  <text x="176" y="166" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#475569">عيادة ألكس كير للأطفال • د. كريم عبد السلام</text>
+</svg>
