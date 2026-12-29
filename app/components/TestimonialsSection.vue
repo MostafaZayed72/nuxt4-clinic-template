@@ -115,7 +115,7 @@ const row2Doubled = computed(() => [
     <!-- Rate Us on Google CTA -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 text-center" data-aos="fade-up">
       <a
-        :href="clinic.googleReviewUrl || 'https://share.google/ToPSVB9YNyI74XhDq'"
+        :href="clinic.googleReviewUrl || 'https://g.page/r/CRjknlDgadgwEAE/review'"
         target="_blank"
         rel="noopener noreferrer"
         class="inline-flex items-center gap-3 rounded-2xl bg-white dark:bg-[#131C26] hover:bg-slate-50 dark:hover:bg-slate-800/90 px-6 py-3.5 border border-slate-200 dark:border-slate-700 shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
