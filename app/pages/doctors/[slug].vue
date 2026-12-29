@@ -28,6 +28,7 @@ watch(
 const selectedService = ref('')
 const requestUrl = useRequestURL()
 const ogImageBySlug: Record<string, string> = {
+  'dr-marwa-mahrous': '/images/og/marwa-mahrous.jpg',
   'dr-hend-hussien': '/images/og/hend.jpg',
   'dr-khaled-elshakankiry': '/images/og/khaled.jpg',
   'hassan-khalifa-clinics': '/images/og/hassan.jpg',

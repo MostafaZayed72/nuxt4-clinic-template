@@ -3,6 +3,7 @@ import { clinicConfig as drMarwaConfig } from './clinic'
 import {
   drHendConfig,
   drKhaledConfig,
+  drMarwaMahrousConfig,
   hassanKhalifaConfig,
   oralignConfig,
 } from './extraClinics'
@@ -729,6 +730,13 @@ const drShoalaConfig: ClinicConfig = {
  * ============================================================================
  */
 export const doctorsRegistry: DoctorDirectoryEntry[] = [
+  {
+    slug: 'dr-marwa-mahrous',
+    logoVariant: 'default',
+    cardImage: '/images/clinics/marwa-mahrous-logo.jpg',
+    featuredTag: { ar: 'الأحدث • محطة الرمل', en: 'Latest • Raml Station' },
+    config: drMarwaMahrousConfig,
+  },
   {
     slug: 'dr-hend-hussien',
     logoVariant: 'default',

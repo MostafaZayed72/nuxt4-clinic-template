@@ -765,3 +765,273 @@ export const oralignConfig: ClinicConfig = {
   ],
   availableSlots: ['12:00 PM', '01:30 PM', '03:00 PM', '04:30 PM', '06:00 PM', '07:30 PM'],
 }
+
+export const drMarwaMahrousConfig: ClinicConfig = {
+  specialty: 'dermatology',
+  clinicName: {
+    ar: 'عيادة د. مروة محروس للجلدية والليزر',
+    en: 'Dr. Marwa Mahrous Dermatology & Laser',
+  },
+  tagline: {
+    ar: 'استشاري الأمراض الجلدية والتجميل والليزر بخبرة أكثر من ١٣ سنة في محطة الرمل، الإسكندرية',
+    en: 'Consultant of Dermatology, Aesthetics & Laser — Over 13 Years Experience in Raml Station, Alexandria',
+  },
+  logoUrl: '/images/clinics/marwa-mahrous-logo.jpg',
+  doctor: {
+    name: { ar: 'د. مروة محروس', en: 'Dr. Marwa Mahrous' },
+    title: {
+      ar: 'استشاري الأمراض الجلدية والتجميل والليزر',
+      en: 'Consultant of Dermatology, Aesthetics & Laser',
+    },
+    specialtyLabel: {
+      ar: 'الأمراض الجلدية والتجميل والليزر',
+      en: 'Dermatology, Aesthetics & Laser',
+    },
+    bio: {
+      ar: 'استشاري الأمراض الجلدية والتجميل والليزر بخبرة تمتد لأكثر من ١٣ عاماً، وعضو الجمعية المصرية للأمراض الجلدية. نقدم أحدث بروتوكولات علاج البشرة والشعر وإزالة الشعر بالليزر والحقن التجميلي الآمن في عيادتنا بمحطة الرمل، الإسكندرية.',
+      en: 'Consultant Dermatologist & Laser Specialist with 13+ years of clinical experience and Member of the Egyptian Society of Dermatology, offering advanced skin, hair, laser, and aesthetic treatments in Raml Station, Alexandria.',
+    },
+    photoUrl: '/images/clinics/khaled-clinic.jpg',
+    experienceYears: 13,
+    patientsCount: '+12,400',
+    proceduresCount: '+6,800',
+    rating: '4.9',
+    credentials: [
+      {
+        ar: 'استشاري الأمراض الجلدية والتجميل والليزر — خبرة ١٣ سنة',
+        en: 'Consultant of Dermatology, Aesthetics & Laser — 13 Years Experience',
+      },
+      {
+        ar: 'عضو الجمعية المصرية للأمراض الجلدية والتناسلية',
+        en: 'Member of the Egyptian Society of Dermatology',
+      },
+      {
+        ar: 'أحدث أجهزة الليزر الطبي وجلسات النضارة وعلاج تساقط الشعر',
+        en: 'Modern Medical Laser Systems, Skin Rejuvenation & Hair Restoration',
+      },
+    ],
+  },
+  contact: {
+    phone: '01276214295',
+    whatsapp: '201276214295',
+    email: 'care@drmarwamahrous.eg',
+    city: { ar: 'محطة الرمل، الإسكندرية', en: 'Raml Station, Alexandria' },
+  },
+  heroSlides: [
+    {
+      image: '/images/clinics/khaled-clinic.jpg',
+      eyebrow: {
+        ar: 'محطة الرمل • ٢٦ شارع الغرفة التجارية',
+        en: 'Raml Station • 26 El-Ghorfa El-Togareya St.',
+      },
+      headline: {
+        ar: 'بشرة صحية نضرة وعناية جلدية متخصصة بأحدث تقنيات الليزر',
+        en: 'Healthy, Radiant Skin & Specialized Dermatology with Modern Laser Care',
+      },
+      subheadline: {
+        ar: 'بإشراف د. مروة محروس — خبرة ١٣ سنة في تشخيص وعلاج الأمراض الجلدية والتجميل والليزر في قلب الإسكندرية.',
+        en: 'Led by Dr. Marwa Mahrous — 13 years of clinical excellence in dermatology, aesthetics, and laser treatments.',
+      },
+      primaryCta: { ar: 'احجز موعدك الآن', en: 'Book Appointment' },
+      secondaryCta: { ar: 'خدمات العيادة', en: 'Our Services' },
+    },
+    {
+      image: '/images/hero-3.jpg',
+      eyebrow: { ar: 'عضو الجمعية المصرية للأمراض الجلدية', en: 'Egyptian Society of Dermatology Member' },
+      headline: {
+        ar: 'جلسات علاجية دقيقة للبشرة والشعر بنتائج طبيعية وآمنة',
+        en: 'Precision Skin & Hair Protocols for Safe, Natural Results',
+      },
+      subheadline: {
+        ar: 'فحص شامل للبشرة وفروة الرأس مع خطة علاج مخصصة ومتابعة مستمرة.',
+        en: 'Comprehensive skin and scalp evaluation with tailored treatment plans and attentive follow-up.',
+      },
+      primaryCta: { ar: 'احجز استشارتك', en: 'Book Consultation' },
+      secondaryCta: { ar: 'المقالات الطبية', en: 'Skin Articles' },
+    },
+  ],
+  services: [
+    {
+      id: 'laser-hair',
+      icon: 'Sparkles',
+      image: '/images/clinics/khaled-clinic.jpg',
+      title: { ar: 'إزالة الشعر بالليزر الطبي', en: 'Medical Laser Hair Removal' },
+      description: {
+        ar: 'أحدث أجهزة الليزر الآمنة لجميع أنواع البشرة مع تبريد فائق لراحة تامة بدون ألم.',
+        en: 'Safe, modern laser technology suitable for all skin types with advanced cooling.',
+      },
+      duration: { ar: '٣٠ دقيقة', en: '30 mins' },
+    },
+    {
+      id: 'skin-rejuv',
+      icon: 'HeartPulse',
+      image: '/images/hero-3.jpg',
+      title: { ar: 'جلسات النضارة والهيدرافيشيال', en: 'Skin Rejuvenation & HydraFacial' },
+      description: {
+        ar: 'تنظيف عميق للبشرة وترطيب مكثف وتوحيد اللون وإزالة آثار الحبوب والتصبغات.',
+        en: 'Deep cleansing, intensive hydration, and brightening for acne marks and pigmentation.',
+      },
+      duration: { ar: '٤٠ دقيقة', en: '40 mins' },
+    },
+    {
+      id: 'hair-loss',
+      icon: 'Activity',
+      image: '/images/cardio-article-2.jpg',
+      title: { ar: 'علاج تساقط الشعر والميزوثيرابي', en: 'Hair Loss & Mesotherapy Care' },
+      description: {
+        ar: 'تشخيص أسباب تساقط الشعر وجلسات البلازما والميزوثيرابي لتقوية البصيلات وزيادة الكثافة.',
+        en: 'Root-cause scalp diagnostics with PRP and mesotherapy to strengthen hair follicles.',
+      },
+      duration: { ar: '٣٠ دقيقة', en: '30 mins' },
+    },
+    {
+      id: 'derm-care',
+      icon: 'ShieldCheck',
+      image: '/images/cardio-article-1.jpg',
+      title: { ar: 'علاج الأمراض الجلدية والحساسية', en: 'Clinical Dermatology & Allergies' },
+      description: {
+        ar: 'تشخيص وعلاج الإكزيما والصدفية وحب الشباب والالتهابات الجلدية للأطفال والكبار.',
+        en: 'Evidence-based care for eczema, psoriasis, acne, and skin allergies for all ages.',
+      },
+      duration: { ar: '٢٥ دقيقة', en: '25 mins' },
+    },
+    {
+      id: 'aesthetic-inject',
+      icon: 'ClipboardCheck',
+      image: '/images/hero-1.jpg',
+      title: { ar: 'إبر النضارة والفيلر والبوتوكس', en: 'Skin Boosters, Fillers & Botox' },
+      description: {
+        ar: 'إجراءات تجميلية دقيقة بمواد أصلية معتمدة تمنحك إشراقة طبيعية بدون مبالغة.',
+        en: 'Precision aesthetic injectables using certified products for subtle, natural radiance.',
+      },
+      duration: { ar: '٣٠ دقيقة', en: '30 mins' },
+    },
+    {
+      id: 'peels',
+      icon: 'Stethoscope',
+      image: '/images/cardio-hero-1.jpg',
+      title: { ar: 'التقشير الكيميائي البارد وعلاج التصبغات', en: 'Cold Chemical Peels & Pigmentation' },
+      description: {
+        ar: 'بروتوكولات آمنة لعلاج الكلف والهالات وتجديد خلايا البشرة بدون فترة نقاهة.',
+        en: 'Gentle protocols for melasma, dark spots, and cellular renewal with minimal downtime.',
+      },
+      duration: { ar: '٣٠ دقيقة', en: '30 mins' },
+    },
+  ],
+  articles: [
+    {
+      id: 'mm-art-1',
+      category: { ar: 'العناية بالبشرة', en: 'Skincare' },
+      title: {
+        ar: 'كيف تختارين روتين العناية المناسب لنوع بشرتك في الإسكندرية؟',
+        en: 'How to Choose the Right Skincare Routine for Your Skin Type',
+      },
+      excerpt: {
+        ar: 'نصائح طبية لحماية البشرة من الرطوبة والشمس والوقاية من التصبغات.',
+        en: 'Clinical tips to protect your skin from humidity, sun exposure, and pigmentation.',
+      },
+      content: {
+        ar: 'يبدأ الروتين الصحيح بتحديد نوع البشرة واستخدام غسول لطيف وواقي شمس مناسب بشكل يومي، مع تجنب الخلطات غير الموثوقة.',
+        en: 'An effective routine starts with identifying your skin type, using a gentle cleanser, and applying broad-spectrum sunscreen daily.',
+      },
+      image: '/images/hero-3.jpg',
+      readTime: { ar: '٤ دقائق قراءة', en: '4 min read' },
+      date: { ar: '٢٨ ديسمبر ٢٠٢٦', en: 'Dec 28, 2026' },
+    },
+    {
+      id: 'mm-art-2',
+      category: { ar: 'علاج الشعر', en: 'Hair Care' },
+      title: {
+        ar: 'أسباب تساقط الشعر الشائعة ومتى تفيد جلسات البلازما والميزوثيرابي؟',
+        en: 'Common Causes of Hair Loss & When PRP or Mesotherapy Helps',
+      },
+      excerpt: {
+        ar: 'أهمية الفحص والتحاليل قبل بدء جلسات تحفيز البصيلات.',
+        en: 'Why lab screening matters before starting follicle stimulation sessions.',
+      },
+      content: {
+        ar: 'علاج تساقط الشعر يبدأ بفحص مخزون الحديد والفيتامينات والغدة الدرقية، ثم اختيار البروتوكول الأنسب لتحفيز النمو.',
+        en: 'Effective hair restoration begins with checking ferritin, vitamins, and thyroid levels before selecting targeted scalp therapy.',
+      },
+      image: '/images/cardio-article-2.jpg',
+      readTime: { ar: '٥ دقائق قراءة', en: '5 min read' },
+      date: { ar: '٢٠ ديسمبر ٢٠٢٦', en: 'Dec 20, 2026' },
+    },
+  ],
+  testimonialsRow1: [
+    {
+      id: 'mm-t1',
+      name: { ar: 'أ. سلمى نصر', en: 'Salma Nasr' },
+      location: { ar: 'محطة الرمل، الإسكندرية', en: 'Raml Station, Alexandria' },
+      treatment: { ar: 'جلسات نضارة وبشرة', en: 'Skin Rejuvenation' },
+      rating: 5,
+      quote: {
+        ar: 'دكتورة مروة محروس قمة في الذوق والأمانة، بشرتي اتحسنت جداً من تاني جلسة.',
+        en: 'Dr. Marwa Mahrous is so kind and honest—my skin improved noticeably by the second session.',
+      },
+    },
+    {
+      id: 'mm-t2',
+      name: { ar: 'أ. هبة الله سمير', en: 'Heba Samir' },
+      location: { ar: 'الأزاريطة، الإسكندرية', en: 'El-Azarita, Alexandria' },
+      treatment: { ar: 'إزالة شعر بالليزر', en: 'Laser Hair Removal' },
+      rating: 5,
+      quote: {
+        ar: 'أجهزة حديثة جداً وتعقيم ممتاز، والنتيجة مريحة وممتازة.',
+        en: 'Very modern laser devices, spotless sterilization, and comfortable results.',
+      },
+    },
+    {
+      id: 'mm-t3',
+      name: { ar: 'م. رنا طارق', en: 'Eng. Rana Tarek' },
+      location: { ar: 'سموحة، الإسكندرية', en: 'Smouha, Alexandria' },
+      treatment: { ar: 'علاج تساقط الشعر', en: 'Hair Loss Care' },
+      rating: 5,
+      quote: {
+        ar: 'شخصتلي السبب بدقة وكتبتلي علاج واضح بعيد عن أي منتجات غالية ملهاش لازمة.',
+        en: 'Accurate diagnosis and an honest, effective treatment plan without unnecessary products.',
+      },
+    },
+  ],
+  testimonialsRow2: [
+    {
+      id: 'mm-t4',
+      name: { ar: 'أ. يمنى عادل', en: 'Yomna Adel' },
+      location: { ar: 'كامب شيزار، الإسكندرية', en: 'Camp Caesar, Alexandria' },
+      treatment: { ar: 'تقشير بارد وتوحيد لون', en: 'Cold Peel & Brightening' },
+      rating: 5,
+      quote: {
+        ar: 'المكان سهل الوصول إليه في شارع الغرفة التجارية والمواعيد منضبطة جداً.',
+        en: 'Easy to reach on El-Ghorfa El-Togareya St. and very punctual appointments.',
+      },
+    },
+    {
+      id: 'mm-t5',
+      name: { ar: 'أ. نورهان فؤاد', en: 'Nourhan Fouad' },
+      location: { ar: 'الشاطبي، الإسكندرية', en: 'El-Shatby, Alexandria' },
+      treatment: { ar: 'علاج حب الشباب', en: 'Acne Treatment' },
+      rating: 5,
+      quote: {
+        ar: 'تجربة ممتازة ومتابعة مستمرة بعد الكشف، بجد شكراً يا دكتورة مروة.',
+        en: 'Wonderful experience with attentive post-visit follow-up. Truly grateful!',
+      },
+    },
+  ],
+  branches: [
+    {
+      id: 'raml-mahrous',
+      name: { ar: 'عيادة د. مروة محروس — محطة الرمل', en: 'Dr. Marwa Mahrous — Raml Station' },
+      address: {
+        ar: '٢٦ شارع الغرفة التجارية، بجوار صيدلية خليل وأعلى كافيه شهرزاد، عمارة لوكاندة النصر، الدور الأول شمال، محطة الرمل، الإسكندرية',
+        en: '26 El-Ghorfa El-Togareya St., Next to Khalil Pharmacy, Above Shahrazad Cafe, Lokandet El-Nasr Bldg, 1st Floor Left, Raml Station, Alexandria',
+      },
+      phone: '01276214295',
+      hours: {
+        ar: 'السبت – الخميس: بالحجز المسبق (٠١٢٧٦٢١٤٢٩٥)',
+        en: 'Sat – Thu: By Appointment (01276214295)',
+      },
+      mapUrl: 'https://maps.google.com/?q=26+El+Ghorfa+El+Togareya+St,Raml+Station,Alexandria,Egypt',
+    },
+  ],
+  availableSlots: ['02:00 PM', '03:00 PM', '04:00 PM', '05:00 PM', '06:00 PM', '07:00 PM', '08:00 PM'],
+}
