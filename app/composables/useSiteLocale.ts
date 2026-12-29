@@ -50,7 +50,6 @@ const uiDictionary = {
       ar: 'تقييمات حقيقية تعكس التزامنا بالدقة الطبية وحسن الاستقبال.',
       en: 'Verified patient experiences reflecting our commitment to clinical precision and care.',
     },
-    rateGoogle: { ar: 'قيّمنا الآن على جوجل', en: 'Rate Us Now on Google' },
   },
   booking: {
     eyebrow: { ar: 'الحجز والتواصل', en: 'Appointments & Contact' },
