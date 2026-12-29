@@ -86,6 +86,7 @@ export interface ClinicConfig {
     email: string
     city: BiText
   }
+  googleReviewUrl?: string
   heroSlides: HeroSlide[]
   services: ServiceItem[]
   articles: ArticleItem[]
