@@ -157,7 +157,7 @@ const sendLeadWhatsapp = () => {
 }
 
 const requestUrl = useRequestURL()
-const ogImageUrl = computed(() => `${requestUrl.origin}/images/og/alexdoctors-og.jpg`)
+const ogImageUrl = computed(() => `${requestUrl.origin}/images/og/alexdoctors-og-v2.jpg`)
 
 useSeoMeta({
   title: () => t(copy.seoTitle),

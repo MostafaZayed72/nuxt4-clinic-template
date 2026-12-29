@@ -83,7 +83,7 @@ const goToPage = (page: number) => {
 }
 
 const requestUrl = useRequestURL()
-const ogImageUrl = computed(() => `${requestUrl.origin}/images/og/alexdoctors-og.jpg`)
+const ogImageUrl = computed(() => `${requestUrl.origin}/images/og/alexdoctors-og-v2.jpg`)
 const pageTitle = computed(() =>
   locale.value === 'ar'
     ? 'دليل مواقع الأطباء والعيادات | الإسكندرية'
