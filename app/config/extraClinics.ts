@@ -791,7 +791,7 @@ export const drMarwaMahrousConfig: ClinicConfig = {
       ar: 'استشاري الأمراض الجلدية والتجميل والليزر بخبرة تمتد لأكثر من ١٣ عاماً، وعضو الجمعية المصرية للأمراض الجلدية. نقدم أحدث بروتوكولات علاج البشرة والشعر وإزالة الشعر بالليزر والحقن التجميلي الآمن في عيادتنا بمحطة الرمل، الإسكندرية.',
       en: 'Consultant Dermatologist & Laser Specialist with 13+ years of clinical experience and Member of the Egyptian Society of Dermatology, offering advanced skin, hair, laser, and aesthetic treatments in Raml Station, Alexandria.',
     },
-    photoUrl: '/images/clinics/khaled-clinic.jpg',
+    photoUrl: '/images/clinics/marwa-mahrous-portrait.jpg',
     experienceYears: 13,
     patientsCount: '+12,400',
     proceduresCount: '+6,800',
